@@ -1,64 +1,1636 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DeTLeng Solutions · Tell Us What Should Work Better</title>
-<meta name="description" content="Bring the problem. DeTLeng works out the solution: websites, automation, AI-assisted workflows, data, documents, customer systems, prototypes and educational solutions.">
-<meta name="theme-color" content="#fff8ed"><link rel="canonical" href="https://solutions.detleng.com/">
-<meta property="og:title" content="DeTLeng Solutions · Tell Us What Should Work Better"><meta property="og:description" content="No technical brief required. Tell us what is happening. We’ll work out what it needs."><meta property="og:type" content="website"><meta property="og:url" content="https://solutions.detleng.com/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeTLeng Solutions · Global Digital, Data & AI Business Systems</title>
+<meta name="description" content="Ireland-based, globally delivered digital, data and AI solutions. Explore 53 practical solution patterns across data engineering, full-stack applications, RAG, AI agents, automation, integrations and business intelligence.">
+<meta name="theme-color" content="#fff8ed">
+<link rel="canonical" href="https://solutions.detleng.com/">
+<meta property="og:title" content="DeTLeng Solutions · Global Practical Solution Provider">
+<meta property="og:description" content="You bring the problem. We work out what it needs. Then we build it — data platforms, business applications, knowledge systems, document intelligence, automation and AI-enabled workflows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://solutions.detleng.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d2824'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23d8ff69'/%3E%3Cpath d='M22 32h20M32 22v20' stroke='%230d2824' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='49' cy='15' r='7' fill='%23ff6b52'/%3E%3C/svg%3E">
 <style>
-:root{--ink:#102b27;--muted:#687771;--paper:#fff8ed;--line:rgba(16,43,39,.12);--lime:#d8ff69;--coral:#ff7059;--cyan:#a7eff3;--blue:#81a8ff;--violet:#d3c4ff;--yellow:#ffe37a;--mint:#baf2d2;--shadow:0 28px 90px rgba(43,67,60,.13);--shadow2:0 16px 45px rgba(43,67,60,.10);--shell:min(1320px,calc(100vw - 40px));--ease:cubic-bezier(.2,.8,.2,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:radial-gradient(circle at 3% 0%,rgba(216,255,105,.30),transparent 23%),radial-gradient(circle at 97% 3%,rgba(167,239,243,.36),transparent 23%),var(--paper);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit}button,input,textarea{font:inherit}button{cursor:pointer}.shell{width:var(--shell);margin:auto}::selection{background:var(--lime);color:var(--ink)}
-.nav-wrap{position:fixed;left:0;right:0;top:15px;z-index:80;pointer-events:none}.nav{pointer-events:auto;width:min(1220px,calc(100vw - 26px));height:68px;margin:auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:0 12px 0 16px;border-radius:999px;background:rgba(255,255,255,.88);border:1px solid rgba(16,43,39,.10);backdrop-filter:blur(24px);box-shadow:0 15px 45px rgba(43,67,60,.10)}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:44px;height:44px;border-radius:14px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-weight:950;position:relative}.brand-mark:before{content:'+';font-size:25px}.brand-mark:after{content:'';position:absolute;right:5px;bottom:5px;width:9px;height:9px;border-radius:4px;background:var(--coral)}.brand-copy{display:flex;flex-direction:column;line-height:1}.brand-copy strong{font-size:13px}.brand-copy span{font-size:8px;letter-spacing:.17em;text-transform:uppercase;color:#70807a;font-weight:850;margin-top:5px}.nav-links{justify-self:end;display:flex;gap:22px}.nav-links a{text-decoration:none;font-size:11px;color:#576863;font-weight:780}.nav-cta{padding:13px 17px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:11px;font-weight:950}.menu{display:none;border:0;background:none}.menu i{display:block;width:22px;height:1.5px;background:var(--ink);margin:5px}
-.eyebrow,.kicker{display:flex;align-items:center;gap:10px;font-size:9px;font-weight:950;letter-spacing:.18em;text-transform:uppercase;color:#347463}.eyebrow:before,.kicker:before{content:'';width:28px;height:1px;background:currentColor}.btn{min-height:54px;padding:0 22px;border-radius:999px;border:1px solid transparent;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:950;transition:.25s var(--ease)}.btn-dark{background:var(--ink);color:#fff}.btn-light{background:#fff;border-color:var(--line)}.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow2)}.section-title{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(52px,5.7vw,80px);line-height:.94;letter-spacing:-.056em;margin:0 0 18px}.section-lede{max-width:760px;color:var(--muted);font-size:17px;line-height:1.7}.reveal{opacity:0;transform:translateY(18px);transition:.7s var(--ease)}.reveal.visible{opacity:1;transform:none}
-.hero{padding:132px 0 80px;min-height:850px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:.96fr 1.04fr;gap:58px;align-items:center}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(66px,7.15vw,108px);line-height:.86;letter-spacing:-.068em;margin:0 0 29px}.hero h1 em{font-weight:500;color:#a64635;position:relative}.hero h1 em:after{content:'';height:14px;position:absolute;left:0;right:0;bottom:5px;background:var(--lime);border-radius:999px;z-index:-1}.hero-lead{font-size:clamp(23px,2.2vw,32px);line-height:1.12;font-weight:790;letter-spacing:-.035em;max-width:700px;margin-bottom:17px}.hero-copy{font-size:16px;line-height:1.74;color:var(--muted);max-width:690px}.hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}.badge{padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.72);font-size:10px;font-weight:850;color:#586a64}.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:29px}
-.switchboard{min-height:630px;border-radius:39px;background:#0c2a25;color:white;position:relative;overflow:hidden;box-shadow:0 38px 100px rgba(20,50,44,.23)}.switchboard:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,rgba(216,255,105,.15),transparent 25%),linear-gradient(rgba(255,255,255,.038) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.038) 1px,transparent 1px);background-size:auto,35px 35px,35px 35px}.sw-top{height:62px;padding:0 22px;border-bottom:1px solid rgba(255,255,255,.09);display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2;color:rgba(255,255,255,.45);font-size:9px;text-transform:uppercase;letter-spacing:.17em}.hub{width:215px;height:215px;border-radius:50%;position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);background:var(--lime);color:var(--ink);display:grid;place-items:center;text-align:center;z-index:4;box-shadow:0 0 0 22px rgba(216,255,105,.06),0 0 0 45px rgba(216,255,105,.025)}.hub span{font-size:8px;letter-spacing:.16em;text-transform:uppercase;font-weight:950;opacity:.55}.hub strong{font-family:Georgia,serif;font-size:29px;font-weight:500;line-height:.95;display:block;max-width:160px;margin-top:8px}.sw-card{position:absolute;z-index:5;padding:13px 15px;border-radius:16px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.07);backdrop-filter:blur(12px);font-size:10px;font-weight:850;animation:drift 6s ease-in-out infinite}.sw-card small{display:block;font-size:7px;text-transform:uppercase;letter-spacing:.14em;color:rgba(255,255,255,.42);margin-bottom:5px}.c1{left:28px;top:115px}.c2{right:29px;top:130px;animation-delay:-1s}.c3{left:27px;bottom:116px;animation-delay:-2s}.c4{right:26px;bottom:110px;animation-delay:-3s}.c5{left:41%;top:92px;animation-delay:-4s}.c6{left:42%;bottom:66px;animation-delay:-5s}.sw-caption{position:absolute;left:25px;right:25px;bottom:21px;border-top:1px solid rgba(255,255,255,.09);padding-top:14px;display:flex;justify-content:space-between;z-index:6}.sw-caption strong{font-family:Georgia,serif;font-size:20px;font-weight:500}.sw-caption span{font-size:9px;color:rgba(255,255,255,.4);max-width:250px;text-align:right;line-height:1.5}@keyframes drift{50%{transform:translateY(-8px)}}
-.start{padding:110px 0;background:#fff}.start-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px}.quote-stack{display:grid;gap:9px}.quote{border-radius:19px;border:1px solid var(--line);padding:17px 18px;background:#fbfdfb;font-size:13px;font-weight:800;line-height:1.45}.quote:nth-child(1){background:#f1ffe9}.quote:nth-child(2){background:#fff3ee}.quote:nth-child(3){background:#eefcff}.quote:nth-child(4){background:#f7f1ff}.quote:nth-child(5){background:#fff9df}.start-copy h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(50px,5.5vw,76px);line-height:.95;letter-spacing:-.055em;margin:0 0 19px}.start-copy p{font-size:16px;line-height:1.72;color:var(--muted)}.start-copy .big{font-size:24px;font-weight:820;color:var(--ink);letter-spacing:-.03em}
-.solutions{padding:110px 0;background:#eef4ef}.solution-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:42px}.solution-card{min-height:310px;border-radius:24px;padding:23px;border:1px solid rgba(16,43,39,.10);display:flex;flex-direction:column;justify-content:space-between;transition:.25s var(--ease)}.solution-card:hover{transform:translateY(-5px);box-shadow:var(--shadow2)}.solution-card small{font-size:8px;text-transform:uppercase;letter-spacing:.15em;font-weight:950;opacity:.55}.solution-card h3{font-family:Georgia,serif;font-size:29px;font-weight:500;line-height:1;margin:35px 0 13px}.solution-card p{font-size:11px;line-height:1.6;color:#536660}.solution-card a{text-decoration:none;font-size:10px;font-weight:950}.s-web{background:#ffd9d0}.s-auto{background:#eaffaf}.s-ai{background:#e7ddff}.s-data{background:#dffaff}.s-doc{background:#dfe8ff}.s-cust{background:#fff1b6}.s-build{background:#d9f7e4}.s-edu{background:#ffe2eb}
-.proof{padding:110px 0;background:#fff}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:42px}.proof-card{min-height:370px;border-radius:29px;padding:25px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}.proof-card.qr{background:#102b27;color:#fff}.proof-card.csv{background:#eafff2}.proof-card.mcq{background:#fff5c9}.proof-card h3{font-family:Georgia,serif;font-size:38px;font-weight:500;margin:25px 0 12px}.proof-card p{font-size:12px;line-height:1.65;opacity:.72}.proof-card .mini{border:1px solid rgba(16,43,39,.12);border-radius:18px;padding:15px;margin:22px 0;background:rgba(255,255,255,.30);font-size:10px;line-height:1.5}.proof-card.qr .mini{border-color:rgba(255,255,255,.15);background:rgba(255,255,255,.06)}.proof-card a{text-decoration:none;font-size:10px;font-weight:950}.proof-note{margin-top:24px;padding:24px;border-radius:22px;background:#f4f8f5;border:1px solid var(--line);font-size:15px;line-height:1.65}.proof-note strong{font-size:21px}
-.finder{padding:110px 0;background:var(--ink);color:#fff}.finder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}.finder .kicker{color:var(--lime)}.finder h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(54px,6vw,84px);line-height:.9;letter-spacing:-.058em;margin:0 0 20px}.finder-copy{font-size:16px;line-height:1.7;color:rgba(255,255,255,.6)}.chat{border-radius:28px;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 34px 90px rgba(0,0,0,.22)}.chat-head{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;background:#fbfdfb}.chat-head strong{font-size:12px}.chat-head span{font-size:8px;text-transform:uppercase;letter-spacing:.15em;color:#70807b;font-weight:900}.chat-body{padding:20px;min-height:410px;max-height:560px;overflow:auto;background:linear-gradient(#fff,#f8fbf8)}.bubble{max-width:86%;border-radius:17px;padding:12px 14px;font-size:11px;line-height:1.55;margin-bottom:9px}.bot{background:#eef5f0;border-bottom-left-radius:5px}.user{background:var(--ink);color:white;margin-left:auto;border-bottom-right-radius:5px}.choices{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 18px}.choice-btn{border:1px solid #d6dfdb;background:#fff;border-radius:999px;padding:9px 11px;font-size:9px;font-weight:850}.chat-foot{padding:13px 16px;border-top:1px solid var(--line);display:flex;gap:8px}.chat-foot button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;font-size:9px;font-weight:900}.chat-foot button:first-child{background:var(--lime);border-color:var(--lime)}
-.process{padding:110px 0;background:#fff}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:42px}.step{border:1px solid var(--line);border-radius:22px;padding:22px;min-height:250px;background:#fbfdfb}.step b{width:38px;height:38px;border-radius:12px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:10px}.step h3{font-family:Georgia,serif;font-size:28px;font-weight:500;margin:48px 0 11px}.step p{font-size:11px;line-height:1.6;color:var(--muted)}.small-start{margin-top:50px;border-radius:30px;background:#fff2e9;border:1px solid rgba(255,112,89,.22);padding:31px}.small-start h3{font-family:Georgia,serif;font-size:42px;font-weight:500;margin:0 0 9px}.offer-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:21px}.offer{border-radius:15px;background:white;border:1px solid rgba(16,43,39,.10);padding:14px;font-size:10px;font-weight:850}
-.principle{padding:100px 0;background:var(--coral);text-align:center}.principle .kicker{justify-content:center;color:#5b241a}.principle .kicker:before{display:none}.principle h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(56px,6.7vw,94px);line-height:.9;letter-spacing:-.06em;max-width:1040px;margin:0 auto 22px}.principle h2 em{font-weight:500;color:#fff}.principle p{font-size:16px;line-height:1.7;max-width:790px;margin:auto}
-.eco{padding:110px 0;background:#edf3ef}.eco-head{display:flex;justify-content:space-between;align-items:end;gap:50px}.eco-head p{max-width:570px;color:var(--muted);font-size:14px;line-height:1.65}.eco-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:42px}.eco-card{min-height:148px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.69);padding:18px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:.25s var(--ease)}.eco-card:hover{background:#fff;transform:translateY(-4px);box-shadow:var(--shadow2)}.eco-card.current{background:var(--lime);border-color:#c3ec5f}.eco-card small{font-size:8px;text-transform:uppercase;letter-spacing:.14em;color:#74857e;font-weight:900}.eco-card strong{font-size:17px}.eco-card span{align-self:flex-end;color:#c24f39}
-.contact{padding:112px 0;background:#5d64e8;color:white;position:relative;overflow:hidden}.contact:after{content:'SOLUTIONS';position:absolute;right:-25px;bottom:-70px;font-size:220px;font-weight:950;letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}.contact-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:55px;align-items:center;position:relative;z-index:2}.contact .kicker{color:var(--lime)}.contact h2{font-family:Georgia,serif;font-size:clamp(58px,6.1vw,86px);font-weight:500;line-height:.9;letter-spacing:-.06em;margin:0 0 21px}.contact-copy{font-size:15px;line-height:1.72;color:rgba(255,255,255,.77)}.contact-lines{margin-top:26px;border-top:1px solid rgba(255,255,255,.23)}.contact-lines div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.23);font-size:10px;font-weight:850}.form-card{background:#fff;color:var(--ink);border-radius:29px;padding:26px;box-shadow:0 30px 85px rgba(40,43,113,.25)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field label{display:block;font-size:9px;font-weight:950;margin-bottom:6px}.field input,.field textarea{width:100%;border:1px solid #d9e0dd;border-radius:14px;background:#fff;padding:13px 14px;outline:none;font-size:11px}.field textarea{min-height:128px;resize:vertical;line-height:1.55}.full{grid-column:1/-1}.check-title{font-size:9px;font-weight:950;margin:14px 0 8px}.checks{display:flex;flex-wrap:wrap;gap:7px}.check{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 10px;font-size:9px;background:#fbfdfb}.form-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.form-actions button{min-height:50px;border-radius:13px;border:0;font-size:11px;font-weight:950}.email-btn{background:var(--ink);color:#fff}.wa-btn{background:#26d366;color:#092517}.form-note{font-size:8px;text-align:center;color:#7b8782;margin-top:10px}.form-status{font-size:9px;color:#3c7060;margin-top:9px;min-height:14px;text-align:center}
-footer{background:#071714;color:rgba(255,255,255,.60);padding:50px 0}.footer-grid{display:grid;grid-template-columns:1.1fr .8fr .8fr 1fr;gap:36px}.footer-brand{font-size:29px;color:white;font-weight:950}.footer-brand span{color:var(--lime)}.footer-label{font-size:8px;text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.36);font-weight:900;margin-bottom:10px}.footer-links{display:flex;flex-direction:column;gap:8px}.footer-links a{text-decoration:none;font-size:11px}.footer-end{font-size:10px;display:flex;flex-direction:column;gap:22px;justify-content:space-between}.footer-end strong{color:white}
-@media(max-width:1100px){.hero-grid,.start-grid,.finder-grid,.contact-grid{grid-template-columns:1fr}.solution-grid{grid-template-columns:repeat(2,1fr)}.proof-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:repeat(2,1fr)}.offer-grid{grid-template-columns:repeat(2,1fr)}.eco-grid{grid-template-columns:repeat(3,1fr)}.nav-links{position:absolute;top:76px;left:12px;right:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:18px;display:none;flex-direction:column;align-items:flex-start}.nav.open .nav-links{display:flex}.nav-cta{display:none}.menu{display:block;justify-self:end}}
-@media(max-width:760px){:root{--shell:min(100% - 26px,1320px)}.hero{padding:112px 0 60px}.hero h1{font-size:clamp(62px,19vw,90px)}.switchboard{min-height:560px;border-radius:28px}.hub{width:175px;height:175px}.c5,.c6{display:none}.sw-card{font-size:9px}.start,.solutions,.proof,.finder,.process,.eco,.contact{padding:82px 0}.solution-grid,.process-grid,.eco-grid{grid-template-columns:1fr 1fr}.offer-grid{grid-template-columns:1fr 1fr}.eco-head{flex-direction:column;align-items:flex-start}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.form-actions{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}}
-@media(max-width:500px){.solution-grid,.process-grid,.eco-grid,.offer-grid{grid-template-columns:1fr}.brand-copy span{display:none}.sw-caption span{display:none}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.sw-card{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+:root{--ink:#102b27;--ink2:#173b35;--paper:#fff8ed;--paper2:#fffdf8;--muted:#687771;--line:rgba(16,43,39,.12);--lime:#d8ff69;--coral:#ff7059;--cyan:#a7eff3;--blue:#81a8ff;--violet:#d3c4ff;--yellow:#ffe37a;--mint:#baf2d2;--cream:#fff0d7;--shadow:0 30px 90px rgba(31,61,53,.14);--shadow2:0 16px 45px rgba(31,61,53,.10);--shell:min(1360px,calc(100vw - 42px));--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}body{margin:0;color:var(--ink);background:var(--paper);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.55}a{color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{width:var(--shell);margin-inline:auto}::selection{background:var(--lime);color:var(--ink)}.skip{position:fixed;z-index:9999;left:10px;top:10px;transform:translateY(-160%);background:#fff;padding:10px 14px;border-radius:999px}.skip:focus{transform:none}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s var(--ease),transform .65s var(--ease)}.reveal.visible{opacity:1;transform:none}.eyebrow,.kicker{display:flex;align-items:center;gap:10px;font-size:9px;font-weight:950;letter-spacing:.18em;text-transform:uppercase;color:#347463;margin:0 0 17px}.eyebrow:before,.kicker:before{content:"";width:28px;height:1px;background:currentColor}.section-title{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(50px,5.7vw,82px);line-height:.94;letter-spacing:-.057em;margin:0 0 18px}.section-lede{max-width:820px;color:var(--muted);font-size:17px;line-height:1.72}.btn{min-height:54px;padding:0 22px;border-radius:999px;border:1px solid transparent;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:950;transition:.24s var(--ease)}.btn-dark{background:var(--ink);color:white}.btn-light{background:white;border-color:var(--line)}.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow2)}
+/* NAV */
+.nav-wrap{position:fixed;left:0;right:0;top:15px;z-index:100;pointer-events:none}.nav{pointer-events:auto;width:min(1260px,calc(100vw - 26px));min-height:68px;margin:auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:0 12px 0 16px;border-radius:999px;background:rgba(255,255,255,.90);border:1px solid rgba(16,43,39,.10);backdrop-filter:blur(24px);box-shadow:0 15px 45px rgba(43,67,60,.10)}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:44px;height:44px;border-radius:14px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-weight:950;position:relative}.brand-mark:before{content:"+";font-size:25px}.brand-mark:after{content:"";position:absolute;right:5px;bottom:5px;width:9px;height:9px;border-radius:4px;background:var(--coral)}.brand-copy{display:flex;flex-direction:column;line-height:1}.brand-copy strong{font-size:13px}.brand-copy span{font-size:8px;letter-spacing:.17em;text-transform:uppercase;color:#70807a;font-weight:850;margin-top:5px}.nav-links{justify-self:end;display:flex;align-items:center;gap:19px}.nav-links a{text-decoration:none;font-size:10px;color:#576863;font-weight:850}.nav-links a:hover{color:var(--ink)}.nav-cta{padding:13px 17px;border-radius:999px;background:var(--ink);color:white;text-decoration:none;font-size:10px;font-weight:950}.menu{display:none;border:0;background:none;padding:8px}.menu i{display:block;width:22px;height:1.5px;background:var(--ink);margin:5px}
+/* HERO */
+.hero{min-height:900px;padding:138px 0 84px;position:relative;overflow:hidden;background:radial-gradient(circle at 2% 0%,rgba(216,255,105,.34),transparent 25%),radial-gradient(circle at 98% 4%,rgba(167,239,243,.36),transparent 25%),linear-gradient(180deg,#fffaf1 0%,#fff8ed 100%)}.hero:after{content:"GLOBAL";position:absolute;right:-3vw;bottom:-6vw;font-size:clamp(120px,18vw,300px);font-weight:950;letter-spacing:-.08em;color:rgba(16,43,39,.028);pointer-events:none}.hero-grid{display:grid;grid-template-columns:.96fr 1.04fr;gap:58px;align-items:center;position:relative;z-index:2}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(66px,7.4vw,112px);line-height:.86;letter-spacing:-.07em;margin:0 0 28px;max-width:780px}.hero h1 em{font-weight:500;color:#ab4936;position:relative}.hero h1 em:after{content:"";height:14px;position:absolute;left:0;right:0;bottom:5px;background:var(--lime);border-radius:999px;z-index:-1}.hero-lead{font-size:clamp(23px,2.2vw,32px);line-height:1.12;font-weight:820;letter-spacing:-.035em;max-width:720px;margin:0 0 17px}.hero-copy{font-size:16px;line-height:1.74;color:var(--muted);max-width:720px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}.hero-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.badge{padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);font-size:9px;font-weight:900;color:#596a64}
+.system-map{min-height:650px;border-radius:40px;background:#0b2824;color:#fff;position:relative;overflow:hidden;box-shadow:0 38px 100px rgba(20,50,44,.24)}.system-map:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 52% 48%,rgba(216,255,105,.15),transparent 24%),radial-gradient(circle at 83% 18%,rgba(129,168,255,.13),transparent 20%),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:auto,auto,36px 36px,36px 36px}.map-top{height:62px;padding:0 23px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.09);position:relative;z-index:2;font-size:8px;text-transform:uppercase;letter-spacing:.17em;color:rgba(255,255,255,.46)}.map-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:225px;height:225px;border-radius:50%;background:var(--lime);color:var(--ink);z-index:4;display:grid;place-items:center;text-align:center;box-shadow:0 0 0 24px rgba(216,255,105,.06),0 0 0 52px rgba(216,255,105,.025)}.map-core small{font-size:8px;text-transform:uppercase;letter-spacing:.16em;font-weight:950;opacity:.55}.map-core strong{display:block;font-family:Georgia,serif;font-size:31px;font-weight:500;line-height:.95;margin-top:8px}.orbit-ring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74%;aspect-ratio:1;border:1px solid rgba(255,255,255,.12);border-radius:50%}.orbit-ring:before{content:"";position:absolute;inset:18%;border:1px dashed rgba(255,255,255,.12);border-radius:50%;animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.flow-node{position:absolute;z-index:5;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.07);backdrop-filter:blur(12px);border-radius:17px;padding:13px 15px;max-width:190px;font-size:10px;font-weight:850;line-height:1.35}.flow-node small{display:block;color:rgba(255,255,255,.42);font-size:7px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:5px}.fn1{left:28px;top:116px}.fn2{right:27px;top:125px}.fn3{left:28px;bottom:132px}.fn4{right:25px;bottom:125px}.fn5{left:40%;top:90px}.fn6{left:40%;bottom:70px}.map-caption{position:absolute;left:25px;right:25px;bottom:21px;padding-top:14px;border-top:1px solid rgba(255,255,255,.09);display:flex;justify-content:space-between;gap:25px;z-index:6}.map-caption strong{font-family:Georgia,serif;font-size:20px;font-weight:500}.map-caption span{font-size:9px;color:rgba(255,255,255,.45);text-align:right;max-width:260px}
+.stats-strip{background:#0b2824;color:white;border-top:1px solid rgba(255,255,255,.08)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:25px;border-right:1px solid rgba(255,255,255,.10)}.stat:last-child{border-right:0}.stat strong{display:block;font-family:Georgia,serif;font-size:34px;font-weight:500;color:var(--lime)}.stat span{font-size:9px;text-transform:uppercase;letter-spacing:.14em;color:rgba(255,255,255,.52)}
+/* POSITION + SELL */
+.position{padding:112px 0;background:#fff}.position-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:70px;align-items:start}.position-copy p{font-size:17px;line-height:1.75;color:var(--muted)}.position-copy .big{font-family:Georgia,serif;font-size:34px;line-height:1.16;color:var(--ink)}.sell-panel{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sell-card{border:1px solid var(--line);border-radius:28px;padding:26px;min-height:420px}.sell-card.no{background:#fff0eb}.sell-card.yes{background:#eaffdc}.sell-card h3{font-family:Georgia,serif;font-size:34px;font-weight:500;margin:0 0 18px}.sell-card ul{list-style:none;margin:0;padding:0}.sell-card li{padding:9px 0;border-bottom:1px solid rgba(16,43,39,.10);font-size:12px;font-weight:770}.sell-card li:before{content:"—";margin-right:8px;color:#9b5544}.sell-card.yes li:before{content:"✓";color:#2c705b}.sell-line{grid-column:1/-1;border-radius:22px;padding:22px;background:var(--ink);color:#fff;font-family:Georgia,serif;font-size:27px;line-height:1.15}.sell-line strong{color:var(--lime);font-weight:500}
+/* PILLARS */
+.pillars{padding:112px 0;background:#edf4ef}.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:42px}.pillar{border-radius:28px;padding:27px;min-height:360px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}.pillar:nth-child(1){background:#dffaff}.pillar:nth-child(2){background:#ffe0d7}.pillar:nth-child(3){background:#e9e0ff}.pillar-no{font-size:9px;text-transform:uppercase;letter-spacing:.15em;font-weight:950;opacity:.55}.pillar h3{font-family:Georgia,serif;font-size:35px;font-weight:500;line-height:1;margin:45px 0 13px}.pillar p{font-size:12px;line-height:1.65;color:#50625d}.pillar b{font-size:17px;letter-spacing:-.02em}.value-chain{margin-top:28px;border-radius:30px;background:var(--ink);color:#fff;padding:28px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:center}.value-chain span{text-align:center;font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:950}.value-chain span:not(:last-child):after{content:" →";color:var(--lime);margin-left:8px}
+/* GLOBAL TRANSFORMATION */
+.transform{padding:112px 0;background:#fff}.transform-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:stretch;margin-top:44px}.transform-col{border:1px solid var(--line);border-radius:30px;padding:28px;background:#fbfdfb}.transform-col.output{background:#f0ffe3}.transform-col h3{font-family:Georgia,serif;font-size:32px;font-weight:500;margin:0 0 21px}.token-grid{display:flex;flex-wrap:wrap;gap:8px}.token{padding:9px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:9px;font-weight:850}.transform-arrow{display:grid;place-items:center;font-size:36px;color:var(--coral)}
+/* FAMILY NAV */
+.catalogue-intro{padding:112px 0;background:#0b2824;color:white}.catalogue-intro .kicker{color:var(--lime)}.catalogue-intro .section-lede{color:rgba(255,255,255,.62)}.family-nav-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:42px}.family-nav-card{min-height:230px;border-radius:24px;background:var(--family);color:var(--ink);padding:20px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:.24s var(--ease)}.family-nav-card:hover{transform:translateY(-5px);box-shadow:0 20px 55px rgba(0,0,0,.18)}.family-nav-card .family-no{font-family:Georgia,serif;font-size:30px}.family-nav-card small{font-size:8px;text-transform:uppercase;letter-spacing:.14em;font-weight:950;opacity:.58}.family-nav-card h3{font-family:Georgia,serif;font-size:24px;font-weight:500;line-height:1.02;margin:10px 0}.family-nav-card p{font-size:9.5px;line-height:1.5;margin:0;opacity:.72}.family-nav-card b{font-size:9px;text-transform:uppercase;letter-spacing:.1em}
+/* CATALOGUE */
+.catalogue{padding:0;background:#f7f5ef}.catalogue-toolbar-wrap{position:sticky;top:94px;z-index:40;background:rgba(247,245,239,.93);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.catalogue-toolbar{width:var(--shell);margin:auto;padding:14px 0;display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:12px;align-items:center}.search-box{position:relative}.search-box input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:0 45px 0 15px;outline:none;font-size:11px}.search-box input:focus{border-color:#659085;box-shadow:0 0 0 4px rgba(52,116,99,.09)}.search-box span{position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:15px;opacity:.5}.filter-row{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.filter-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 10px;font-size:8px;font-weight:950}.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}.catalogue-status{font-size:9px;color:var(--muted);grid-column:1/-1;margin-top:-3px}.family-block{padding:88px 0;border-bottom:1px solid var(--line)}.family-block:nth-child(even){background:#fff}.family-head{width:var(--shell);margin:auto;display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:start;border-radius:30px;background:var(--family);padding:28px}.family-index{font-family:Georgia,serif;font-size:52px;line-height:.9}.family-head h2{font-family:Georgia,serif;font-size:clamp(38px,4.4vw,62px);font-weight:500;line-height:.95;letter-spacing:-.05em;margin:0 0 10px}.family-head p{margin:0;max-width:720px;font-size:12px;line-height:1.6}.family-head .kicker{margin-bottom:12px;color:rgba(16,43,39,.65)}.family-count{border:1px solid rgba(16,43,39,.14);border-radius:999px;padding:9px 11px;font-size:8px;text-transform:uppercase;letter-spacing:.12em;font-weight:950;white-space:nowrap}.product-list{width:var(--shell);margin:16px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}.product-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.22s var(--ease)}.product-card:hover{box-shadow:var(--shadow2)}.product-card[open]{grid-column:span 2;box-shadow:var(--shadow2)}.product-card summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:20px}.product-card summary::-webkit-details-marker{display:none}.product-number{width:45px;height:45px;border-radius:14px;background:#eef4ef;display:grid;place-items:center;font-size:10px;font-weight:950}.product-summary-copy small{font-size:7px;text-transform:uppercase;letter-spacing:.14em;color:#7c8984;font-weight:950}.product-summary-copy h3{font-size:18px;line-height:1.1;letter-spacing:-.025em;margin:4px 0 6px}.product-summary-copy p{margin:0;color:var(--muted);font-size:10px;line-height:1.45}.product-toggle{font-size:25px;color:var(--coral);transition:.2s}.product-card[open] .product-toggle{transform:rotate(45deg)}.product-body{padding:0 24px 24px 81px;border-top:1px solid var(--line);font-size:13px;line-height:1.72;color:#566862}.product-body h3{color:var(--ink);font-size:12px;text-transform:uppercase;letter-spacing:.12em;margin:24px 0 8px}.product-body p{margin:10px 0}.product-body ul,.product-body ol{padding-left:20px}.product-body li{margin:5px 0}.product-body blockquote{margin:18px 0;padding:15px 17px;border-left:4px solid var(--coral);background:#fff5ef;border-radius:0 14px 14px 0;color:var(--ink);font-weight:800}.product-body strong{color:var(--ink)}.product-action{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}.text-button{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;font-size:10px;font-weight:850;color:var(--muted)}.no-results{display:none;width:var(--shell);margin:0 auto;padding:80px 0;text-align:center}.no-results.show{display:block}
+/* FLAGSHIP */
+.flagship{padding:112px 0;background:#111c18;color:#fff;position:relative;overflow:hidden}.flagship:before{content:"OPERATIONS";position:absolute;right:-25px;bottom:-90px;font-size:210px;font-weight:950;letter-spacing:-.08em;color:rgba(255,255,255,.025)}.flagship .kicker{color:var(--lime)}.flagship .section-lede{color:rgba(255,255,255,.62)}.flag-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:42px;position:relative;z-index:2}.flag-card{border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:22px;min-height:300px;background:rgba(255,255,255,.045)}.flag-card:nth-child(1){box-shadow:inset 0 4px 0 var(--cyan)}.flag-card:nth-child(2){box-shadow:inset 0 4px 0 var(--coral)}.flag-card:nth-child(3){box-shadow:inset 0 4px 0 var(--violet)}.flag-card:nth-child(4){box-shadow:inset 0 4px 0 var(--lime)}.flag-card h3{font-family:Georgia,serif;font-size:30px;font-weight:500;margin:18px 0}.flag-card ul{list-style:none;padding:0;margin:0}.flag-card li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:10px;color:rgba(255,255,255,.65)}.flag-users{margin-top:26px;padding:22px;border:1px solid rgba(255,255,255,.12);border-radius:22px;display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:2}.flag-users span{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,.07);font-size:9px;font-weight:850}
+/* WORKFLOW / ENGAGEMENT */
+.how{padding:112px 0;background:#fff}.journey{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:42px}.journey-card{border:1px solid var(--line);border-radius:20px;padding:18px;min-height:235px;background:#fbfdfb}.journey-card b{width:35px;height:35px;border-radius:11px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:9px}.journey-card h3{font-family:Georgia,serif;font-size:22px;font-weight:500;line-height:1.05;margin:37px 0 10px}.journey-card p{font-size:9.5px;color:var(--muted);line-height:1.55}.engagement{margin-top:55px;border-radius:32px;background:#fff1e8;padding:31px}.engagement h3{font-family:Georgia,serif;font-size:39px;font-weight:500;margin:0 0 8px}.engagement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.engage-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;min-height:130px}.engage-card strong{display:block;font-size:13px;margin-bottom:7px}.engage-card span{font-size:10px;line-height:1.55;color:var(--muted)}
+/* SECTORS + DIFFERENCE */
+.sectors{padding:105px 0;background:#eef4ef}.sector-grid{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}.sector{padding:11px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:10px;font-weight:850}.difference-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:50px}.difference-card{border-radius:22px;border:1px solid var(--line);background:#fff;padding:19px;min-height:205px}.difference-card:nth-child(1){background:#eaffdc}.difference-card:nth-child(2){background:#dffaff}.difference-card:nth-child(3){background:#e9e0ff}.difference-card:nth-child(4){background:#fff0d7}.difference-card:nth-child(5){background:#ffe2da}.difference-card small{font-size:8px;text-transform:uppercase;letter-spacing:.14em;font-weight:950;opacity:.55}.difference-card h3{font-family:Georgia,serif;font-size:24px;font-weight:500;line-height:1.05;margin:25px 0 9px}.difference-card p{font-size:10px;line-height:1.55;color:#5b6c66}
+/* PROOF */
+.proof{padding:112px 0;background:#fff}.proof-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:42px}.proof-card{border-radius:24px;padding:20px;min-height:280px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;transition:.24s var(--ease)}.proof-card:hover{transform:translateY(-5px);box-shadow:var(--shadow2)}.proof-card:nth-child(1){background:#102b27;color:#fff}.proof-card:nth-child(2){background:#eafff2}.proof-card:nth-child(3){background:#fff5c9}.proof-card:nth-child(4){background:#e5faff}.proof-card:nth-child(5){background:#eee7ff}.proof-card small{font-size:8px;text-transform:uppercase;letter-spacing:.14em;font-weight:950;opacity:.55}.proof-card h3{font-family:Georgia,serif;font-size:29px;font-weight:500;line-height:1;margin:35px 0 12px}.proof-card p{font-size:10px;line-height:1.6;opacity:.72}.proof-card b{font-size:9px;text-transform:uppercase;letter-spacing:.1em}
+/* NETWORK */
+.network{padding:112px 0;background:#edf3ef}.network-group{margin-top:38px}.network-group-title{font-size:9px;font-weight:950;text-transform:uppercase;letter-spacing:.16em;margin-bottom:10px;color:#63736d}.network-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.network-card{min-height:140px;border-radius:20px;border:1px solid var(--line);padding:17px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:.23s var(--ease);background:#fff}.network-card:hover{transform:translateY(-4px);box-shadow:var(--shadow2)}.network-card small{font-size:8px;line-height:1.4;text-transform:uppercase;letter-spacing:.12em;font-weight:900;color:#64746e}.network-card strong{font-size:17px}.network-card span{align-self:flex-end}.tone-current{background:var(--lime)}.tone-coral{background:#ffe0d7}.tone-mint{background:#e4fff0}.tone-cyan{background:#e0faff}.tone-violet{background:#eee7ff}.tone-blue{background:#e5ecff}.tone-yellow{background:#fff4c7}.tone-lime{background:#efffc4}.tone-ink{background:#102b27;color:#fff}.tone-ink small{color:rgba(255,255,255,.55)}
+/* FINAL POSITION */
+.positioning{padding:105px 0;background:var(--coral);text-align:center}.positioning .kicker{justify-content:center;color:#5a2419}.positioning .kicker:before{display:none}.positioning h2{font-family:Georgia,serif;font-size:clamp(55px,6.7vw,96px);font-weight:500;line-height:.9;letter-spacing:-.062em;margin:0 auto 24px;max-width:1050px}.positioning h2 em{font-weight:500;color:white}.positioning p{max-width:850px;margin:0 auto;font-size:16px;line-height:1.72}.core-principle{margin:32px auto 0;max-width:900px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.core-principle div{padding:18px;border-radius:18px;background:rgba(255,255,255,.22);font-family:Georgia,serif;font-size:23px}
+/* CONTACT */
+.contact{padding:116px 0;background:#5d64e8;color:#fff;position:relative;overflow:hidden}.contact:after{content:"SOLUTIONS";position:absolute;right:-25px;bottom:-80px;font-size:220px;font-weight:950;letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}.contact-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:58px;align-items:center;position:relative;z-index:2}.contact .kicker{color:var(--lime)}.contact h2{font-family:Georgia,serif;font-size:clamp(58px,6.1vw,88px);font-weight:500;line-height:.9;letter-spacing:-.06em;margin:0 0 21px}.contact-copy{font-size:15px;line-height:1.72;color:rgba(255,255,255,.78)}.contact-lines{margin-top:26px;border-top:1px solid rgba(255,255,255,.23)}.contact-lines div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.23);font-size:10px;font-weight:850}.form-card{background:#fff;color:var(--ink);border-radius:29px;padding:27px;box-shadow:0 30px 85px rgba(40,43,113,.25)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field label{display:block;font-size:9px;font-weight:950;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid #d9e0dd;border-radius:14px;background:#fff;padding:13px 14px;outline:none;font-size:11px}.field textarea{min-height:120px;resize:vertical;line-height:1.55}.full{grid-column:1/-1}.check-title{font-size:9px;font-weight:950;margin:14px 0 8px}.checks{display:flex;flex-wrap:wrap;gap:7px}.check{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 10px;font-size:9px;background:#fbfdfb}.form-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.form-actions button{min-height:52px;border-radius:13px;border:0;font-size:11px;font-weight:950}.email-btn{background:var(--ink);color:#fff}.wa-btn{background:#26d366;color:#092517}.form-note{font-size:8px;text-align:center;color:#7b8782;margin-top:10px}.form-status{font-size:9px;color:#3c7060;margin-top:9px;min-height:14px;text-align:center}
+footer{background:#071714;color:rgba(255,255,255,.62);padding:50px 0}.footer-grid{display:grid;grid-template-columns:1.1fr .8fr .8fr 1fr;gap:36px}.footer-brand{font-size:30px;color:#fff;font-weight:950}.footer-brand span{color:var(--lime)}.footer-label{font-size:8px;text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.36);font-weight:900;margin-bottom:10px}.footer-links{display:flex;flex-direction:column;gap:8px}.footer-links a{text-decoration:none;font-size:11px}.footer-end{font-size:10px;display:flex;flex-direction:column;gap:22px;justify-content:space-between}.footer-end strong{color:white}
+@media(max-width:1180px){.family-nav-grid{grid-template-columns:repeat(3,1fr)}.journey{grid-template-columns:repeat(3,1fr)}.difference-grid{grid-template-columns:repeat(3,1fr)}.proof-grid{grid-template-columns:repeat(3,1fr)}.network-cards{grid-template-columns:repeat(3,1fr)}.nav-links{gap:12px}}
+@media(max-width:980px){.hero-grid,.position-grid,.contact-grid{grid-template-columns:1fr}.pillar-grid{grid-template-columns:1fr}.value-chain{grid-template-columns:1fr}.value-chain span:not(:last-child):after{content:" ↓"}.transform-grid{grid-template-columns:1fr}.transform-arrow{transform:rotate(90deg)}.flag-grid{grid-template-columns:1fr 1fr}.engagement-grid{grid-template-columns:1fr 1fr}.nav-links{position:absolute;top:76px;left:12px;right:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:18px;display:none;flex-direction:column;align-items:flex-start}.nav.open .nav-links{display:flex}.nav-cta{display:none}.menu{display:block;justify-self:end}.stats-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}}
+@media(max-width:760px){:root{--shell:min(100% - 26px,1360px)}.hero{padding:112px 0 64px;min-height:auto}.hero h1{font-size:clamp(60px,18vw,88px)}.system-map{min-height:560px;border-radius:28px}.map-core{width:170px;height:170px}.fn5,.fn6{display:none}.position,.pillars,.transform,.catalogue-intro,.flagship,.how,.sectors,.proof,.network,.contact{padding:82px 0}.sell-panel{grid-template-columns:1fr}.sell-line{grid-column:auto}.family-nav-grid{grid-template-columns:1fr 1fr}.catalogue-toolbar-wrap{top:82px}.catalogue-toolbar{grid-template-columns:1fr}.filter-row{justify-content:flex-start;overflow:auto;flex-wrap:nowrap;padding-bottom:2px}.filter-btn{white-space:nowrap}.family-block{padding:65px 0}.family-head{grid-template-columns:auto 1fr}.family-count{grid-column:1/-1;justify-self:start}.product-list{grid-template-columns:1fr}.product-card[open]{grid-column:auto}.product-body{padding:0 20px 22px 20px}.journey{grid-template-columns:1fr 1fr}.difference-grid{grid-template-columns:1fr 1fr}.proof-grid{grid-template-columns:1fr 1fr}.network-cards{grid-template-columns:1fr 1fr}.core-principle{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.form-actions{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}}
+@media(max-width:500px){.family-nav-grid,.journey,.difference-grid,.proof-grid,.network-cards,.engagement-grid,.flag-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid rgba(255,255,255,.10)}.brand-copy span{display:none}.map-caption span{display:none}.flow-node{font-size:9px;max-width:140px}.fn1,.fn3{left:13px}.fn2,.fn4{right:13px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<header class="nav-wrap"><nav class="nav" id="nav"><a class="brand" href="#home"><span class="brand-mark"></span><span class="brand-copy"><strong>DeTLeng Solutions</strong><span>Problem → working solution</span></span></a><div class="nav-links"><a href="#problems">Problems</a><a href="#solutions">Solutions</a><a href="#proof">Public Tools</a><a href="#finder">Solution Finder</a><a href="#ecosystem">Network</a><a href="#contact">Contact</a></div><a class="nav-cta" href="#contact">Tell Us the Problem →</a><button class="menu" id="menu" aria-label="Menu"><i></i><i></i></button></nav></header>
-<main>
-<section class="hero" id="home"><div class="shell hero-grid"><div class="reveal"><p class="eyebrow">DeTLeng Solutions · Ireland · Remote worldwide</p><h1>What should<br><em>work better?</em></h1><p class="hero-lead">Tell us what is happening. We’ll work out what it needs.</p><p class="hero-copy">A website that does more. Repetitive work that stops wasting time. Data that becomes usable. Customer questions that become easier to handle. An idea turned into a working tool. You do not need to choose the technology first.</p><div class="hero-badges"><span class="badge">Websites</span><span class="badge">Automation</span><span class="badge">AI-assisted workflows</span><span class="badge">Data</span><span class="badge">Documents</span><span class="badge">Business tools</span><span class="badge">Education</span></div><div class="hero-actions"><a class="btn btn-dark" href="#contact">Tell Us the Problem →</a><a class="btn btn-light" href="#solutions">See What We Can Build ↓</a></div></div><div class="switchboard reveal"><div class="sw-top"><span>Solution Switchboard</span><span>Open for problems</span></div><div class="hub"><div><span>Start here</span><strong>What should work better?</strong></div></div><div class="sw-card c1"><small>Customer facing</small>Website</div><div class="sw-card c2"><small>Repeated work</small>Automation</div><div class="sw-card c3"><small>Messy information</small>Data & Documents</div><div class="sw-card c4"><small>Knowledge & content</small>AI / Education</div><div class="sw-card c5"><small>Need something new</small>Working Tool</div><div class="sw-card c6"><small>Too many questions</small>Customer Flow</div><div class="sw-caption"><strong>Problem first. Technology second.</strong><span>The right solution may be simple, automated, AI-assisted or custom.</span></div></div></div></section>
-<section class="start" id="problems"><div class="shell start-grid"><div class="quote-stack reveal"><div class="quote">“Why are we still doing this manually?”</div><div class="quote">“Our website exists, but it is not helping enough.”</div><div class="quote">“We keep cleaning the same spreadsheet.”</div><div class="quote">“Customers keep asking us the same things.”</div><div class="quote">“I have an idea, but I do not know how to build it.”</div></div><div class="start-copy reveal"><p class="kicker">Start with the situation</p><h2>You do not have to choose a service before talking to us.</h2><p>Most people do not arrive thinking about APIs, automation platforms or AI models. They arrive because something is slow, confusing, repetitive, scattered or simply not working as well as it should.</p><p>That is enough. Tell us what is happening. We can work out whether the answer is a better website, a workflow, automation, a small internal tool, a dashboard, an AI-assisted process, a customer enquiry system, a document solution, a data-cleaning pipeline, a prototype, an educational tool — or something much simpler.</p><p class="big">The technology is not the starting point.<br><strong>The problem is.</strong></p></div></div></section>
-<section class="solutions" id="solutions"><div class="shell"><div class="reveal"><p class="kicker">What we can work on</p><h2 class="section-title">From one annoying problem<br>to a working solution.</h2><p class="section-lede">These are examples, not boxes you must fit into.</p></div><div class="solution-grid">
-<article class="solution-card s-web reveal"><div><small>Website</small><h3>Website Rescue</h3><p>Message, mobile experience, enquiry flow, forms, CTA or technical issues.</p></div><a href="#contact" data-prefill="Our website needs help.">My Website Needs Help →</a></article>
-<article class="solution-card s-auto reveal"><div><small>Repeated work</small><h3>Workflow Automation</h3><p>Files, emails, spreadsheets, reports, forms or customer enquiries that keep repeating.</p></div><a href="#contact" data-prefill="We have a repetitive workflow that may be suitable for automation.">Show Us the Manual Work →</a></article>
-<article class="solution-card s-ai reveal"><div><small>AI-assisted</small><h3>Practical AI Solutions</h3><p>Reading, classifying, extracting, searching, drafting, comparing or answering where AI supports a real outcome.</p></div><a href="#contact" data-prefill="We would like to discuss an AI-assisted solution around a real problem.">Discuss an AI Solution →</a></article>
-<article class="solution-card s-data reveal"><div><small>Data</small><h3>Data & Spreadsheets</h3><p>Clean, combine, validate, report or automate recurring data work.</p></div><a href="#contact" data-prefill="We have a data or spreadsheet process that should work better.">Make My Data Useful →</a></article>
-<article class="solution-card s-doc reveal"><div><small>Documents</small><h3>Document Workflows</h3><p>PDFs, invoices, forms, applications and reports turned into structured information or repeatable processing.</p></div><a href="#contact" data-prefill="We have a document workflow that may be suitable for automation.">Automate My Documents →</a></article>
-<article class="solution-card s-cust reveal"><div><small>Customers</small><h3>Enquiry Systems</h3><p>Website, WhatsApp, email, FAQ, lead capture and follow-up shaped into a clearer customer experience.</p></div><a href="#contact" data-prefill="We want to improve how customer enquiries are handled.">Improve My Enquiries →</a></article>
-<article class="solution-card s-build reveal"><div><small>Build</small><h3>Working Prototypes</h3><p>Internal tool, dashboard, calculator, client portal or workflow interface — a first useful version.</p></div><a href="#contact" data-prefill="We have an idea and want to explore a working prototype.">Prototype My Idea →</a></article>
-<article class="solution-card s-edu reveal"><div><small>Education</small><h3>Educational Solutions</h3><p>Question generation, assessment workflows, learning content, course utilities and custom educational tools.</p></div><a href="#contact" data-prefill="We would like to discuss an educational tool or workflow.">Build an Educational Solution →</a></article>
-</div></div></section>
-<section class="proof" id="proof"><div class="shell"><div class="reveal"><p class="kicker">Use something we built</p><h2 class="section-title">Do not just take our word for it.</h2><p class="section-lede">Small public tools are useful on their own. They also show the habit of building something real and letting people use it.</p></div><div class="proof-grid"><article class="proof-card qr reveal"><div><small>Free public utility</small><h3>QR Studio</h3><p>Create QR codes for websites, WhatsApp, Wi-Fi, contacts and more.</p><div class="mini">Free: create the QR.<br><strong>Bigger opportunity:</strong> build the page, campaign or customer flow behind it.</div></div><a href="https://qr.detleng.com/" target="_blank">Use QR Studio ↗</a></article><article class="proof-card csv reveal"><div><small>Free public utility</small><h3>CSV Cleaner</h3><p>Upload messy CSV data, clean common problems, preview changes and download a clean copy.</p><div class="mini">Free: clean one file.<br><strong>Bigger opportunity:</strong> automate the files you clean every week.</div></div><a href="https://csv.detleng.com/" target="_blank">Use CSV Cleaner ↗</a></article><article class="proof-card mcq reveal"><div><small>Free public utility</small><h3>MCQ Generator</h3><p>Paste factual text, generate basic questions, attempt the quiz and review the answers.</p><div class="mini">Free: generate a quick quiz.<br><strong>Bigger opportunity:</strong> smarter questions and workflows around your own material.</div></div><a href="https://mcq.detleng.com/" target="_blank">Use MCQ Generator ↗</a></article></div><div class="proof-note reveal"><strong>Useful first. Promotional second.</strong><br>If a free tool solves the whole problem, excellent. If it reveals a bigger one, that is where a conversation can begin.</div></div></section>
-<section class="finder" id="finder"><div class="shell finder-grid"><div class="reveal"><p class="kicker">Solution Finder</p><h2>Not sure what you need?</h2><p class="finder-copy">Choose the closest description of your situation. This browser-side guide points you toward a sensible next conversation — without pretending to be an AI assistant.</p><a class="btn btn-light" style="margin-top:24px;background:transparent;color:white;border-color:rgba(255,255,255,.16)" href="#contact">Or tell us in your own words →</a></div><div class="chat reveal"><div class="chat-head"><strong>DeTLeng Solution Finder</strong><span>Browser guide</span></div><div class="chat-body" id="chatBody"></div><div class="chat-foot"><button onclick="restartFinder()">Start again</button><button onclick="scrollToContact()">Send my situation</button></div></div></div></section>
-<section class="process"><div class="shell"><div class="reveal"><p class="kicker">How we work</p><h2 class="section-title">No giant process.<br>Start with reality.</h2></div><div class="process-grid"><article class="step reveal"><b>01</b><h3>Tell us what is happening.</h3><p>No technical specification required. “This takes too long” is a valid starting point.</p></article><article class="step reveal"><b>02</b><h3>We work out what it needs.</h3><p>Sometimes technology. Sometimes automation. Sometimes AI. Sometimes a simpler fix.</p></article><article class="step reveal"><b>03</b><h3>Build the useful version.</h3><p>Prototype, test, adjust and make the core outcome work before adding unnecessary complexity.</p></article><article class="step reveal"><b>04</b><h3>Improve from real usage.</h3><p>Reality teaches more than assumptions. Useful systems evolve around how people actually work.</p></article></div><div class="small-start reveal"><h3>You do not have to begin with a huge project.</h3><p>Small entry points make it easier to discover whether a bigger solution is worth building.</p><div class="offer-grid"><div class="offer">Problem Session</div><div class="offer">Small Digital Fix</div><div class="offer">Automation Sprint</div><div class="offer">Prototype Sprint</div><div class="offer">Monthly Care</div></div></div></div></section>
-<section class="principle"><div class="shell reveal"><p class="kicker">A simple principle</p><h2>We are not trying to sell you technology you do not need. <em>The goal is something working better.</em></h2><p>Not every problem needs AI. Not every workflow needs automation. Not every website needs rebuilding. The solution should earn its place by making the real situation better.</p></div></section>
-<section class="eco" id="ecosystem"><div class="shell"><div class="eco-head reveal"><div><p class="kicker">The DeTLeng / AapKaUstaad necklace</p><h2 class="section-title">Different doors.<br>One problem-solving direction.</h2></div><p>Every site has its own role: public tools, proof, automation, AI, business, education, local conversation and broad problem-solving. Solutions is part of the same ecosystem — so it appears here too.</p></div><div class="eco-grid">
-<a class="eco-card reveal" href="https://www.detleng.com/" target="_blank"><small>Digital ecosystem</small><strong>DeTLeng</strong><span>↗</span></a><a class="eco-card current reveal" href="https://solutions.detleng.com/"><small>You are here</small><strong>Solutions</strong><span>●</span></a><a class="eco-card reveal" href="https://platform.detleng.com/" target="_blank"><small>Working systems</small><strong>Platform</strong><span>↗</span></a><a class="eco-card reveal" href="https://insights.detleng.com/" target="_blank"><small>Research & thinking</small><strong>Insights</strong><span>↗</span></a><a class="eco-card reveal" href="https://casestudy.detleng.com/" target="_blank"><small>Evidence</small><strong>Case Studies</strong><span>↗</span></a><a class="eco-card reveal" href="https://inteligencia.detleng.com/" target="_blank"><small>Applied intelligence</small><strong>Inteligencia</strong><span>↗</span></a><a class="eco-card reveal" href="https://agents.detleng.com/" target="_blank"><small>AI capability</small><strong>Agents</strong><span>↗</span></a><a class="eco-card reveal" href="https://automation.detleng.com/" target="_blank"><small>Repeated work</small><strong>Automation</strong><span>↗</span></a><a class="eco-card reveal" href="https://naveed.detleng.com/" target="_blank"><small>Business</small><strong>Business Solutions</strong><span>↗</span></a><a class="eco-card reveal" href="https://mni.detleng.com/" target="_blank"><small>Solution provider</small><strong>MNI</strong><span>↗</span></a><a class="eco-card reveal" href="https://lfds.detleng.com/" target="_blank"><small>Longford · Ireland</small><strong>LFDS</strong><span>↗</span></a><a class="eco-card reveal" href="https://qr.detleng.com/" target="_blank"><small>Free public utility</small><strong>QR Studio</strong><span>↗</span></a><a class="eco-card reveal" href="https://csv.detleng.com/" target="_blank"><small>Free public utility</small><strong>CSV Cleaner</strong><span>↗</span></a><a class="eco-card reveal" href="https://mcq.detleng.com/" target="_blank"><small>Free public utility</small><strong>MCQ Generator</strong><span>↗</span></a><a class="eco-card reveal" href="https://naveed.aapkaustaad.com/" target="_blank"><small>Education</small><strong>Educational Solutions</strong><span>↗</span></a><a class="eco-card reveal" href="https://alnoor.aapkaustaad.com/" target="_blank"><small>Education initiative</small><strong>AL-NOOR</strong><span>↗</span></a>
-</div></div></section>
-<section class="contact" id="contact"><div class="shell contact-grid"><div class="reveal"><p class="kicker">Tell us the problem</p><h2>What would you like to work better?</h2><p class="contact-copy">You can send one sentence. You can explain the whole situation. You can even say: <strong>“I do not know what I need, but this is the problem.”</strong> That is enough to start.</p><div class="contact-lines"><div>No technical brief.</div><div>No service selection required.</div><div>No need to know the solution first.</div><div>Ireland · working remotely with clients worldwide.</div></div></div><form class="form-card reveal" id="enquiryForm" onsubmit="return false;"><div class="form-grid"><div class="field"><label for="name">Your name *</label><input id="name" required placeholder="Your name"></div><div class="field"><label for="email">Email *</label><input id="email" type="email" required placeholder="you@example.com"></div><div class="field full"><label for="problem">What is happening? *</label><textarea id="problem" required placeholder="Tell us in your own words. What takes too long, keeps going wrong, feels repetitive, confuses people or should work better?"></textarea></div><div class="field full"><label for="outcome">What would a better result look like?</label><textarea id="outcome" placeholder="If this problem disappeared, what would be different?"></textarea></div></div><div class="check-title">What do you already have? (optional)</div><div class="checks"><label class="check"><input type="checkbox" value="Website"> Website</label><label class="check"><input type="checkbox" value="Spreadsheet / data"> Spreadsheet/data</label><label class="check"><input type="checkbox" value="Documents"> Documents</label><label class="check"><input type="checkbox" value="Existing software"> Existing software</label><label class="check"><input type="checkbox" value="Manual process"> Manual process</label><label class="check"><input type="checkbox" value="Idea only"> Idea only</label><label class="check"><input type="checkbox" value="Not sure"> Not sure</label></div><div class="form-actions"><button class="email-btn" type="button" onclick="sendEmail()">Email DeTLeng →</button><button class="wa-btn" type="button" onclick="sendWhatsApp()">WhatsApp Naveed</button></div><div class="form-note">Your email or WhatsApp app will open with the message prepared. You stay in control of sending it.</div><div class="form-status" id="formStatus"></div></form></div></section>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav-wrap"><nav class="nav" id="nav" aria-label="Main navigation"><a class="brand" href="#home"><span class="brand-mark"></span><span class="brand-copy"><strong>DeTLeng Solutions</strong><span>Global practical solution provider</span></span></a><div class="nav-links"><a href="#position">Why us</a><a href="#catalogue">53 Solutions</a><a href="#flagship">Flagship</a><a href="#how">How we work</a><a href="#proof">Proof</a><a href="#ecosystem">Network</a><a href="#contact">Contact</a></div><a class="nav-cta" href="#contact">Tell Us the Problem →</a><button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i></button></nav></header>
+<main id="main">
+<section class="hero" id="home"><div class="shell hero-grid"><div class="reveal"><p class="eyebrow">DeTLeng Solutions · Ireland-Based · Globally Delivered</p><h1>Turn business friction into <em>working systems.</em></h1><p class="hero-lead">You bring the problem. We work out what it needs. Then we build it.</p><p class="hero-copy">Tell us what is slow, repetitive, confusing, disconnected, difficult to search, difficult to analyse or difficult to manage. We design practical digital, data and AI-enabled systems for businesses, organisations and professionals worldwide — without making you choose the technology first.</p><div class="hero-badges"><span class="badge">Data Engineering</span><span class="badge">Full-Stack Digital Products</span><span class="badge">RAG & Generative AI</span><span class="badge">Agentic Workflows</span><span class="badge">Automation</span><span class="badge">Integration</span></div><div class="hero-actions"><a class="btn btn-dark" href="#contact">Tell Us the Problem →</a><a class="btn btn-light" href="#catalogue">Explore 53 Solution Patterns ↓</a></div></div><div class="system-map reveal" aria-label="Visual showing business inputs moving through understanding, product development and intelligence toward useful outcomes"><div class="map-top"><span>DeTLeng Solution System</span><span>Problem first · Outcome last</span></div><div class="orbit-ring"></div><div class="map-core"><div><small>Start with reality</small><strong>Understand<br>Build<br>Connect</strong></div></div><div class="flow-node fn1"><small>Business inputs</small>Data · Spreadsheets · Databases</div><div class="flow-node fn2"><small>Knowledge inputs</small>Documents · Emails · Human knowledge</div><div class="flow-node fn3"><small>Working product</small>Applications · Portals · Dashboards</div><div class="flow-node fn4"><small>Useful outcome</small>Decisions · Automation · Better service</div><div class="flow-node fn5"><small>Intelligence</small>RAG · AI · Semantic search</div><div class="flow-node fn6"><small>Controlled action</small>Agents · Tools · Approvals</div><div class="map-caption"><strong>Raw Data → Working Application → Intelligent System → Business Outcome</strong><span>Capabilities are ingredients. The problem decides which ones earn a place.</span></div></div></div></section>
+<section class="stats-strip"><div class="shell stats-grid"><div class="stat"><strong>53</strong><span>Detailed solution patterns</span></div><div class="stat"><strong>10</strong><span>Product families</span></div><div class="stat"><strong>3</strong><span>Core technical pillars</span></div><div class="stat"><strong>Global</strong><span>Ireland-based delivery</span></div></div></section>
+<section class="position" id="position"><div class="shell position-grid"><div class="position-copy reveal"><p class="kicker">Our position</p><h2 class="section-title">Technology is the method.<br>The outcome is the product.</h2><p class="big">We do not begin by asking which framework, cloud or AI model you want.</p><p>We begin with the business situation: what is slow, repetitive, disconnected, difficult to search, difficult to analyse or difficult to manage. From there we decide whether the route needs better data, an application, automation, RAG, an agent, integration — or something much simpler.</p><p>The client should not have to assemble Data Engineering, Full-Stack Product Development and AI into one solution. That is the job of the solution architecture.</p></div><div class="sell-panel reveal"><div class="sell-card no"><h3>We do not sell</h3><ul><li>Coding hours</li><li>Python</li><li>React</li><li>Django</li><li>APIs</li><li>Databases</li><li>BigQuery</li><li>Vector databases</li><li>LangGraph</li><li>RAG</li><li>AI agents</li></ul></div><div class="sell-card yes"><h3>We sell</h3><ul><li>Less manual work</li><li>Easier access to information</li><li>Faster decisions</li><li>Better customer experiences</li><li>Cleaner data</li><li>Automated workflows</li><li>Searchable business knowledge</li><li>Better operational visibility</li><li>Connected systems</li><li>Intelligent business applications</li><li>Practical AI-enabled solutions</li></ul></div><div class="sell-line">Implementation tools change. <strong>The business outcome is what has to survive.</strong></div></div></div></section>
+<section class="pillars"><div class="shell"><div class="reveal"><p class="kicker">The three-pillar advantage</p><h2 class="section-title">Reliable information.<br>Usable products. Intelligent action.</h2><p class="section-lede">Our underlying capability spans the layers that real business problems often cross instead of treating data, applications and AI as unrelated worlds.</p></div><div class="pillar-grid"><article class="pillar reveal"><div><span class="pillar-no">01 · Data Engineering</span><h3>Make information reliable.</h3><p>Reliable data ingestion, transformation, storage, modelling, pipelines, analytics-ready datasets and data quality.</p></div><b>Foundation for reporting, analytics and AI.</b></article><article class="pillar reveal"><div><span class="pillar-no">02 · Full-Stack Digital Product Development</span><h3>Make information usable.</h3><p>Modern user interfaces, business applications, databases, APIs, authentication, portals, dashboards and complete web systems.</p></div><b>Turn capability into something people can actually use.</b></article><article class="pillar reveal"><div><span class="pillar-no">03 · RAG, Generative AI & Agentic Systems</span><h3>Make information intelligent and actionable.</h3><p>Knowledge systems, semantic search, document intelligence, AI agents, tool calling, workflows, multimodal AI, MCP integrations and controlled automation.</p></div><b>Add intelligence only where it creates useful leverage.</b></article></div><div class="value-chain reveal"><span>Data</span><span>Product</span><span>Intelligence</span><span>Action</span><span>Value</span></div></div></section>
+<section class="transform"><div class="shell"><div class="reveal"><p class="kicker">Our global market message</p><h2 class="section-title">Your business already has the raw material.</h2><p class="section-lede">Data, documents, processes, people and knowledge can become connected, searchable, intelligent and actionable digital systems.</p></div><div class="transform-grid reveal"><div class="transform-col"><h3>What you already have</h3><div class="token-grid"><span class="token">Data</span><span class="token">Documents</span><span class="token">Emails</span><span class="token">Spreadsheets</span><span class="token">Databases</span><span class="token">APIs</span><span class="token">Images</span><span class="token">Voice</span><span class="token">Websites</span><span class="token">Business Processes</span><span class="token">Human Knowledge</span></div></div><div class="transform-arrow">→</div><div class="transform-col output"><h3>What it can become</h3><div class="token-grid"><span class="token">Data Platforms</span><span class="token">Business Applications</span><span class="token">Knowledge Assistants</span><span class="token">Document Intelligence</span><span class="token">Analytics Systems</span><span class="token">AI Agents</span><span class="token">Automated Workflows</span><span class="token">Customer Portals</span><span class="token">Management Intelligence</span><span class="token">Integrated AI Systems</span></div></div></div></div></section>
+<section class="catalogue-intro" id="catalogue"><div class="shell"><div class="reveal"><p class="kicker">The complete solution catalogue</p><h2 class="section-title">53 solution patterns.<br>Ten practical families.</h2><p class="section-lede">This is not a menu you must understand before contacting us. It is a catalogue of what a real business problem can become when data, product development, AI, automation and integration are combined around an outcome.</p></div><div class="family-nav-grid"><a class="family-nav-card reveal" href="#family-01" style="--family:#b7f4ff">
+      <span class="family-no">01</span>
+      <div><small>5 solutions</small><h3>Business Data &amp; Intelligence Systems</h3><p>Bring scattered operational data together, make it trustworthy, and prepare it for reporting, analytics and AI.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-02" style="--family:#ffd9cf">
+      <span class="family-no">02</span>
+      <div><small>7 solutions</small><h3>Full-Stack Business Applications</h3><p>Replace spreadsheet-email-paper coordination with secure portals and workflow-based business applications.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-03" style="--family:#e7ddff">
+      <span class="family-no">03</span>
+      <div><small>6 solutions</small><h3>AI Knowledge &amp; RAG Products</h3><p>Turn approved documents, manuals and policies into grounded, searchable knowledge experiences.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-04" style="--family:#dbe7ff">
+      <span class="family-no">04</span>
+      <div><small>5 solutions</small><h3>Document Intelligence</h3><p>Extract, classify, compare and route information that arrives through documents and media.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-05" style="--family:#eaffad">
+      <span class="family-no">05</span>
+      <div><small>8 solutions</small><h3>AI Agents &amp; Business Automation</h3><p>Move repetitive requests, emails and research from information toward organised, reviewable action.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-06" style="--family:#c9f6df">
+      <span class="family-no">06</span>
+      <div><small>9 solutions</small><h3>Data + AI Intelligence Products</h3><p>Combine reliable data with AI analysis, monitoring, management reporting and semantic search.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-07" style="--family:#ffe6a8">
+      <span class="family-no">07</span>
+      <div><small>3 solutions</small><h3>Connected AI &amp; Integration Systems</h3><p>Create controlled gateways between AI, business tools, APIs, databases, documents and permissions.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-08" style="--family:#ffdce8">
+      <span class="family-no">08</span>
+      <div><small>3 solutions</small><h3>Intelligent Customer Experiences</h3><p>Help visitors find answers, choose the right option and reach sales teams with better context.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-09" style="--family:#ccedff">
+      <span class="family-no">09</span>
+      <div><small>4 solutions</small><h3>AI-Powered Internal Operations</h3><p>Turn meetings, voice, cases and workflows into structured, reusable operational intelligence.</p></div>
+      <b>Explore →</b>
+    </a><a class="family-nav-card reveal" href="#family-10" style="--family:#f4dfbd">
+      <span class="family-no">10</span>
+      <div><small>3 solutions</small><h3>Custom &amp; White-Label Digital Products</h3><p>White-label platforms, custom AI products and focused internal tools without unnecessary platform bloat.</p></div>
+      <b>Explore →</b>
+    </a></div></div></section>
+<section class="catalogue" aria-label="53 solution catalogue"><div class="catalogue-toolbar-wrap"><div class="catalogue-toolbar"><div class="search-box"><input id="catalogueSearch" type="search" placeholder="Search all 53 solutions — e.g. invoice, stock, RAG, portal, reporting…" aria-label="Search the solution catalogue"><span>⌕</span></div><div class="filter-row" id="familyFilters"><button class="filter-btn active" data-filter="all">All 53</button><button class="filter-btn" data-filter="1">01</button><button class="filter-btn" data-filter="2">02</button><button class="filter-btn" data-filter="3">03</button><button class="filter-btn" data-filter="4">04</button><button class="filter-btn" data-filter="5">05</button><button class="filter-btn" data-filter="6">06</button><button class="filter-btn" data-filter="7">07</button><button class="filter-btn" data-filter="8">08</button><button class="filter-btn" data-filter="9">09</button><button class="filter-btn" data-filter="10">10</button></div><div class="catalogue-status" id="catalogueStatus">Showing all 53 solutions across 10 product families.</div></div></div><section class="family-block" id="family-01" data-family-section="1" style="--family:#b7f4ff">
+      <div class="family-head reveal">
+        <div class="family-index">01</div>
+        <div><p class="kicker">Product family 01</p><h2>Business Data &amp; Intelligence Systems</h2><p>Bring scattered operational data together, make it trustworthy, and prepare it for reporting, analytics and AI.</p></div>
+        <span class="family-count">5 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="1" data-product="1">
+          <summary>
+            <span class="product-number">01</span>
+            <div class="product-summary-copy"><small>Solution 01</small><h3>Modern Business Data Platform</h3><p>One reliable foundation for business data instead of disconnected information silos.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><h3>The Problem</h3>
+<p>Business information is spread across Excel files, databases, SaaS platforms, APIs and different departments.</p>
+<h3>What We Build</h3>
+<p>A central data environment that continuously brings information together and prepares it for analytics, reporting and AI.</p>
+<h3>Typical Components</h3>
+<ul>
+<li>data ingestion</li>
+<li>ETL/ELT pipelines</li>
+<li>data warehouse</li>
+<li>data modelling</li>
+<li>scheduled processing</li>
+<li>validation</li>
+<li>transformation</li>
+<li>monitoring</li>
+<li>analytics datasets</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>manufacturers</li>
+<li>ecommerce</li>
+<li>logistics</li>
+<li>professional services</li>
+<li>growing SMEs</li>
+<li>multi-system organisations</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>One reliable foundation for business data instead of disconnected information silos.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Modern Business Data Platform">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="1. Modern Business Data Platform">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="1" data-product="2">
+          <summary>
+            <span class="product-number">02</span>
+            <div class="product-summary-copy"><small>Solution 02</small><h3>Business Data Warehouse</h3><p>A reliable version of business truth.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>We consolidate operational information into a structured analytics-ready warehouse.</p>
+<h3>Possible Sources</h3>
+<ul>
+<li>CRM</li>
+<li>ERP</li>
+<li>sales</li>
+<li>finance</li>
+<li>stock</li>
+<li>website</li>
+<li>APIs</li>
+<li>spreadsheets</li>
+<li>production systems</li>
+</ul>
+<h3>Deliverable</h3>
+<p>A clean, organised data model that can support dashboards, reporting, AI and operational analysis.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>A reliable version of business truth.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Business Data Warehouse">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="2. Business Data Warehouse">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="1" data-product="3">
+          <summary>
+            <span class="product-number">03</span>
+            <div class="product-summary-copy"><small>Solution 03</small><h3>Automated Data Pipeline System</h3><p>Business data moves automatically instead of being manually copied.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><h3>Purpose</h3>
+<p>Replace repetitive manual exports, imports and spreadsheet consolidation.</p>
+<h3>Example</h3>
+<p>Instead of:</p>
+<p><strong>download CSV → clean → copy → merge → upload → report</strong></p>
+<p>we create:</p>
+<p><strong>source → automatic pipeline → validation → transformation → destination</strong></p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Business data moves automatically instead of being manually copied.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Automated Data Pipeline System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="3. Automated Data Pipeline System">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="1" data-product="4">
+          <summary>
+            <span class="product-number">04</span>
+            <div class="product-summary-copy"><small>Solution 04</small><h3>Data Quality &amp; Monitoring System</h3><p>Find bad data before it reaches management reports or AI systems.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A system that detects:</p>
+<ul>
+<li>missing data</li>
+<li>duplicate records</li>
+<li>unexpected values</li>
+<li>schema changes</li>
+<li>broken pipelines</li>
+<li>delayed feeds</li>
+<li>abnormal record counts</li>
+<li>inconsistent business rules</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Find bad data before it reaches management reports or AI systems.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Data Quality &amp; Monitoring System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="4. Data Quality &amp; Monitoring System">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="1" data-product="5">
+          <summary>
+            <span class="product-number">05</span>
+            <div class="product-summary-copy"><small>Solution 05</small><h3>Data Consolidation &amp; Migration Solution</h3><p>Move from fragmented legacy data toward a usable modern foundation.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>We help organisations bring scattered or legacy information into a cleaner environment.</p>
+<h3>Possible Inputs</h3>
+<ul>
+<li>CSV</li>
+<li>Excel</li>
+<li>databases</li>
+<li>old applications</li>
+<li>exports</li>
+<li>cloud systems</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Move from fragmented legacy data toward a usable modern foundation.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Data Consolidation &amp; Migration Solution">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="5. Data Consolidation &amp; Migration Solution">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-02" data-family-section="2" style="--family:#ffd9cf">
+      <div class="family-head reveal">
+        <div class="family-index">02</div>
+        <div><p class="kicker">Product family 02</p><h2>Full-Stack Business Applications</h2><p>Replace spreadsheet-email-paper coordination with secure portals and workflow-based business applications.</p></div>
+        <span class="family-count">7 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="2" data-product="6">
+          <summary>
+            <span class="product-number">06</span>
+            <div class="product-summary-copy"><small>Solution 06</small><h3>Custom Business Operations Portal</h3><p>One place to manage the work.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A secure application built around a client's real workflow.</p>
+<h3>Possible Modules</h3>
+<ul>
+<li>users</li>
+<li>customers</li>
+<li>requests</li>
+<li>tasks</li>
+<li>jobs</li>
+<li>documents</li>
+<li>status</li>
+<li>comments</li>
+<li>approvals</li>
+<li>reporting</li>
+</ul>
+<h3>Suitable For</h3>
+<p>Businesses currently coordinating operations using:</p>
+<ul>
+<li>spreadsheets</li>
+<li>email</li>
+<li>WhatsApp</li>
+<li>paper</li>
+<li>disconnected applications</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>One place to manage the work.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Custom Business Operations Portal">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="6. Custom Business Operations Portal">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="2" data-product="7">
+          <summary>
+            <span class="product-number">07</span>
+            <div class="product-summary-copy"><small>Solution 07</small><h3>Client Portal</h3><p>Give customers a professional digital service experience.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A branded secure environment where customers can:</p>
+<ul>
+<li>log in</li>
+<li>submit requests</li>
+<li>upload documents</li>
+<li>check status</li>
+<li>download outputs</li>
+<li>communicate</li>
+<li>access knowledge</li>
+<li>view reports</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>consultants</li>
+<li>agencies</li>
+<li>accountants</li>
+<li>training organisations</li>
+<li>B2B services</li>
+<li>professional firms</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Give customers a professional digital service experience.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Client Portal">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="7. Client Portal">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="2" data-product="8">
+          <summary>
+            <span class="product-number">08</span>
+            <div class="product-summary-copy"><small>Solution 08</small><h3>Customer Request &amp; Service Management System</h3><p>Stop losing customer requests across email, phone and messaging apps.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Capture and manage:</p>
+<ul>
+<li>customer requests</li>
+<li>issues</li>
+<li>enquiries</li>
+<li>service jobs</li>
+<li>quotations</li>
+<li>follow-ups</li>
+</ul>
+<h3>Workflow</h3>
+<p><strong>Request → Assign → Work → Update → Complete → Report</strong></p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Stop losing customer requests across email, phone and messaging apps.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Customer Request &amp; Service Management System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="8. Customer Request &amp; Service Management System">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="2" data-product="9">
+          <summary>
+            <span class="product-number">09</span>
+            <div class="product-summary-copy"><small>Solution 09</small><h3>Quote &amp; Job Management Platform</h3><p>Designed for businesses that receive enquiries and convert them into quotations and jobs.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Designed for businesses that receive enquiries and convert them into quotations and jobs.</p>
+<h3>Features</h3>
+<ul>
+<li>enquiry capture</li>
+<li>customer records</li>
+<li>quotation preparation</li>
+<li>status tracking</li>
+<li>job details</li>
+<li>attachments</li>
+<li>notes</li>
+<li>follow-up</li>
+<li>reporting</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>trades</li>
+<li>service businesses</li>
+<li>contractors</li>
+<li>consultants</li>
+</ul>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Quote &amp; Job Management Platform">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="9. Quote &amp; Job Management Platform">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="2" data-product="10">
+          <summary>
+            <span class="product-number">10</span>
+            <div class="product-summary-copy"><small>Solution 10</small><h3>Inventory &amp; Stock Application</h3><p>Know what is available, what moved and what needs attention.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><h3>Features</h3>
+<ul>
+<li>products</li>
+<li>stock levels</li>
+<li>movements</li>
+<li>locations</li>
+<li>reorder levels</li>
+<li>alerts</li>
+<li>usage history</li>
+<li>reporting</li>
+<li>optional barcode workflows</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Know what is available, what moved and what needs attention.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Inventory &amp; Stock Application">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="10. Inventory &amp; Stock Application">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="2" data-product="11">
+          <summary>
+            <span class="product-number">11</span>
+            <div class="product-summary-copy"><small>Solution 11</small><h3>Quality &amp; Inspection Application</h3><p>For organisations currently recording inspections on paper or spreadsheets.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>For organisations currently recording inspections on paper or spreadsheets.</p>
+<h3>Features</h3>
+<ul>
+<li>inspection forms</li>
+<li>photos</li>
+<li>issue classification</li>
+<li>corrective actions</li>
+<li>status</li>
+<li>audit history</li>
+<li>dashboards</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>manufacturing</li>
+<li>engineering</li>
+<li>warehousing</li>
+<li>food production</li>
+<li>property operations</li>
+</ul>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Quality &amp; Inspection Application">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="11. Quality &amp; Inspection Application">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="2" data-product="12">
+          <summary>
+            <span class="product-number">12</span>
+            <div class="product-summary-copy"><small>Solution 12</small><h3>Training &amp; Compliance Management Platform</h3><p>Know who is trained, what is missing and what is expiring.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Manage:</p>
+<ul>
+<li>employees/learners</li>
+<li>courses</li>
+<li>certifications</li>
+<li>expiry dates</li>
+<li>assessments</li>
+<li>training status</li>
+<li>reminders</li>
+<li>compliance records</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Know who is trained, what is missing and what is expiring.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Training &amp; Compliance Management Platform">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="12. Training &amp; Compliance Management Platform">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-03" data-family-section="3" style="--family:#e7ddff">
+      <div class="family-head reveal">
+        <div class="family-index">03</div>
+        <div><p class="kicker">Product family 03</p><h2>AI Knowledge &amp; RAG Products</h2><p>Turn approved documents, manuals and policies into grounded, searchable knowledge experiences.</p></div>
+        <span class="family-count">6 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="3" data-product="13">
+          <summary>
+            <span class="product-number">13</span>
+            <div class="product-summary-copy"><small>Solution 13</small><h3>Company Knowledge Assistant</h3><p>Ask company knowledge instead of searching through folders.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Turn company information into a private searchable AI environment.</p>
+<h3>Sources</h3>
+<ul>
+<li>PDFs</li>
+<li>policies</li>
+<li>manuals</li>
+<li>procedures</li>
+<li>handbooks</li>
+<li>FAQs</li>
+<li>technical documentation</li>
+</ul>
+<h3>User Example</h3>
+<blockquote>
+<p>“What is our process for a damaged supplier delivery?”</p>
+</blockquote>
+<p>The system retrieves the relevant information and responds with grounded evidence.</p>
+<h3>Features</h3>
+<ul>
+<li>document ingestion</li>
+<li>semantic search</li>
+<li>RAG</li>
+<li>citations</li>
+<li>source references</li>
+<li>controlled responses</li>
+<li>document filters</li>
+<li>access controls</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Ask company knowledge instead of searching through folders.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Company Knowledge Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="13. Company Knowledge Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="3" data-product="14">
+          <summary>
+            <span class="product-number">14</span>
+            <div class="product-summary-copy"><small>Solution 14</small><h3>Manufacturing SOP Assistant</h3><p>Operational knowledge available when staff need it.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>AI access to:</p>
+<ul>
+<li>SOPs</li>
+<li>work instructions</li>
+<li>machine manuals</li>
+<li>quality procedures</li>
+<li>safety documentation</li>
+<li>troubleshooting guidance</li>
+</ul>
+<h3>Example</h3>
+<blockquote>
+<p>“What checks are required before starting this machine?”</p>
+</blockquote>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Operational knowledge available when staff need it.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Manufacturing SOP Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="14. Manufacturing SOP Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="3" data-product="15">
+          <summary>
+            <span class="product-number">15</span>
+            <div class="product-summary-copy"><small>Solution 15</small><h3>Internal Employee Knowledge Assistant</h3><p>Reduce repetitive internal support requests.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Answer repetitive internal questions relating to:</p>
+<ul>
+<li>HR</li>
+<li>IT</li>
+<li>onboarding</li>
+<li>leave</li>
+<li>expenses</li>
+<li>policies</li>
+<li>systems</li>
+<li>procedures</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Reduce repetitive internal support requests.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Internal Employee Knowledge Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="15. Internal Employee Knowledge Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="3" data-product="16">
+          <summary>
+            <span class="product-number">16</span>
+            <div class="product-summary-copy"><small>Solution 16</small><h3>Training &amp; Learning AI Tutor</h3><p>An AI learning assistant grounded in approved training content.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>An AI learning assistant grounded in approved training content.</p>
+<h3>Capabilities</h3>
+<ul>
+<li>explanations</li>
+<li>questions</li>
+<li>hints</li>
+<li>practice</li>
+<li>quizzes</li>
+<li>learner support</li>
+<li>revision</li>
+<li>topic search</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>training centres</li>
+<li>corporate learning</li>
+<li>online education</li>
+<li>compliance training</li>
+</ul>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Training &amp; Learning AI Tutor">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="16. Training &amp; Learning AI Tutor">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="3" data-product="17">
+          <summary>
+            <span class="product-number">17</span>
+            <div class="product-summary-copy"><small>Solution 17</small><h3>Compliance &amp; Policy Assistant</h3><p>Make compliance information easier to find and verify.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Users can ask questions across:</p>
+<ul>
+<li>policies</li>
+<li>standards</li>
+<li>compliance documents</li>
+<li>procedures</li>
+<li>internal rules</li>
+</ul>
+<p>The assistant returns relevant evidence and source material.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Make compliance information easier to find and verify.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Compliance &amp; Policy Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="17. Compliance &amp; Policy Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="3" data-product="18">
+          <summary>
+            <span class="product-number">18</span>
+            <div class="product-summary-copy"><small>Solution 18</small><h3>Maintenance Knowledge Assistant</h3><p>Reuse organisational maintenance knowledge instead of repeatedly starting from zero.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Connect:</p>
+<ul>
+<li>maintenance manuals</li>
+<li>historical issues</li>
+<li>previous repairs</li>
+<li>fault documentation</li>
+<li>troubleshooting guides</li>
+</ul>
+<h3>Example</h3>
+<blockquote>
+<p>“Have we had this fault before and what fixed it?”</p>
+</blockquote>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Reuse organisational maintenance knowledge instead of repeatedly starting from zero.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Maintenance Knowledge Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="18. Maintenance Knowledge Assistant">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-04" data-family-section="4" style="--family:#dbe7ff">
+      <div class="family-head reveal">
+        <div class="family-index">04</div>
+        <div><p class="kicker">Product family 04</p><h2>Document Intelligence</h2><p>Extract, classify, compare and route information that arrives through documents and media.</p></div>
+        <span class="family-count">5 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="4" data-product="19">
+          <summary>
+            <span class="product-number">19</span>
+            <div class="product-summary-copy"><small>Solution 19</small><h3>Intelligent Document Processing System</h3><p>Turn documents into usable business data.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Automatically process:</p>
+<ul>
+<li>PDFs</li>
+<li>invoices</li>
+<li>forms</li>
+<li>reports</li>
+<li>emails</li>
+<li>scanned documents</li>
+</ul>
+<h3>Possible Outputs</h3>
+<ul>
+<li>structured JSON</li>
+<li>database records</li>
+<li>summaries</li>
+<li>classifications</li>
+<li>extracted fields</li>
+<li>alerts</li>
+<li>workflow actions</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Turn documents into usable business data.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Intelligent Document Processing System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="19. Intelligent Document Processing System">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="4" data-product="20">
+          <summary>
+            <span class="product-number">20</span>
+            <div class="product-summary-copy"><small>Solution 20</small><h3>Invoice &amp; Purchase Document Processor</h3><p>Reduce manual invoice data entry.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Extract:</p>
+<ul>
+<li>supplier</li>
+<li>invoice number</li>
+<li>amount</li>
+<li>tax</li>
+<li>dates</li>
+<li>purchase references</li>
+<li>line items</li>
+</ul>
+<p>Then validate and send information into another workflow.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Reduce manual invoice data entry.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Invoice &amp; Purchase Document Processor">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="20. Invoice &amp; Purchase Document Processor">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="4" data-product="21">
+          <summary>
+            <span class="product-number">21</span>
+            <div class="product-summary-copy"><small>Solution 21</small><h3>Tender / RFP Intelligence Assistant</h3><p>Turn a long tender into a clear response checklist.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Analyse large tender documents.</p>
+<h3>Extract</h3>
+<ul>
+<li>deadlines</li>
+<li>mandatory requirements</li>
+<li>qualifications</li>
+<li>documentation</li>
+<li>deliverables</li>
+<li>evaluation criteria</li>
+<li>risks</li>
+<li>response requirements</li>
+</ul>
+<h3>Output</h3>
+<p>A structured action plan.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Turn a long tender into a clear response checklist.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Tender / RFP Intelligence Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="21. Tender / RFP Intelligence Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="4" data-product="22">
+          <summary>
+            <span class="product-number">22</span>
+            <div class="product-summary-copy"><small>Solution 22</small><h3>Contract &amp; Policy Analysis Assistant</h3><p>Designed as information and document-analysis support, with professional review retained where appropriate.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><h3>Functions</h3>
+<ul>
+<li>locate clauses</li>
+<li>compare documents</li>
+<li>summarise obligations</li>
+<li>identify defined terms</li>
+<li>extract dates</li>
+<li>locate relevant passages</li>
+</ul>
+<h3>Important</h3>
+<p>Designed as information and document-analysis support, with professional review retained where appropriate.</p>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Contract &amp; Policy Analysis Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="22. Contract &amp; Policy Analysis Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="4" data-product="23">
+          <summary>
+            <span class="product-number">23</span>
+            <div class="product-summary-copy"><small>Solution 23</small><h3>Multimodal Document &amp; Media Processor</h3><p>Capture useful business information regardless of how it arrives.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Accept:</p>
+<ul>
+<li>text</li>
+<li>documents</li>
+<li>screenshots</li>
+<li>images</li>
+<li>photographs</li>
+<li>voice</li>
+<li>audio</li>
+</ul>
+<p>and transform information into structured business records.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Capture useful business information regardless of how it arrives.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Multimodal Document &amp; Media Processor">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="23. Multimodal Document &amp; Media Processor">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-05" data-family-section="5" style="--family:#eaffad">
+      <div class="family-head reveal">
+        <div class="family-index">05</div>
+        <div><p class="kicker">Product family 05</p><h2>AI Agents &amp; Business Automation</h2><p>Move repetitive requests, emails and research from information toward organised, reviewable action.</p></div>
+        <span class="family-count">8 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="5" data-product="24">
+          <summary>
+            <span class="product-number">24</span>
+            <div class="product-summary-copy"><small>Solution 24</small><h3>AI Email Triage Assistant</h3><p>Turn inbox traffic into organised work.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Incoming email is automatically:</p>
+<ul>
+<li>classified</li>
+<li>prioritised</li>
+<li>analysed</li>
+<li>information extracted</li>
+<li>assigned</li>
+<li>summarised</li>
+<li>response drafted</li>
+</ul>
+<h3>Optional</h3>
+<p>Human approval before any message is sent.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Turn inbox traffic into organised work.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Email Triage Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="24. AI Email Triage Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="25">
+          <summary>
+            <span class="product-number">25</span>
+            <div class="product-summary-copy"><small>Solution 25</small><h3>AI Customer Enquiry Assistant</h3><p>Handle customer enquiries faster and more consistently.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Understand incoming enquiries from:</p>
+<ul>
+<li>website</li>
+<li>email</li>
+<li>chat</li>
+<li>uploaded documents</li>
+</ul>
+<h3>System Can</h3>
+<ul>
+<li>recognise intent</li>
+<li>identify urgency</li>
+<li>extract details</li>
+<li>recommend service</li>
+<li>prepare response</li>
+<li>assign next action</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Handle customer enquiries faster and more consistently.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Customer Enquiry Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="25. AI Customer Enquiry Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="26">
+          <summary>
+            <span class="product-number">26</span>
+            <div class="product-summary-copy"><small>Solution 26</small><h3>Business Workflow Agent</h3><p>Ask for work, not just information.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>An agent that can perform controlled business tasks.</p>
+<h3>Example</h3>
+<p>Manager asks:</p>
+<blockquote>
+<p>“Find this month's delayed orders and prepare a management summary.”</p>
+</blockquote>
+<p>Agent can:</p>
+<ol>
+<li>query data</li>
+<li>calculate results</li>
+<li>analyse exceptions</li>
+<li>generate visualisations</li>
+<li>prepare explanation</li>
+</ol>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Ask for work, not just information.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Business Workflow Agent">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="26. Business Workflow Agent">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="27">
+          <summary>
+            <span class="product-number">27</span>
+            <div class="product-summary-copy"><small>Solution 27</small><h3>AI Request-to-Action Workflow</h3><p>Move repetitive requests from inbox to controlled execution.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><h3>Flow</h3>
+<p>Request arrives</p>
+<p>→ AI understands it</p>
+<p>→ retrieves information</p>
+<p>→ uses business tools</p>
+<p>→ prepares an action</p>
+<p>→ human approves if necessary</p>
+<p>→ action is completed</p>
+<p>→ result is logged</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Move repetitive requests from inbox to controlled execution.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Request-to-Action Workflow">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="27. AI Request-to-Action Workflow">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="28">
+          <summary>
+            <span class="product-number">28</span>
+            <div class="product-summary-copy"><small>Solution 28</small><h3>AI Approval Assistant</h3><p>Designed to support decision-makers.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Designed to support decision-makers.</p>
+<h3>Examples</h3>
+<ul>
+<li>purchase requests</li>
+<li>expenses</li>
+<li>supplier exceptions</li>
+<li>quality issues</li>
+<li>service exceptions</li>
+</ul>
+<h3>AI Prepares</h3>
+<ul>
+<li>summary</li>
+<li>supporting information</li>
+<li>applicable policy</li>
+<li>risk flags</li>
+<li>recommended route</li>
+</ul>
+<p>Human keeps final authority.</p>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Approval Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="28. AI Approval Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="29">
+          <summary>
+            <span class="product-number">29</span>
+            <div class="product-summary-copy"><small>Solution 29</small><h3>Research Agent</h3><p>Turn a research question into an organised evidence-backed briefing.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A controlled research workflow capable of:</p>
+<ul>
+<li>finding information</li>
+<li>collecting evidence</li>
+<li>comparing sources</li>
+<li>organising findings</li>
+<li>identifying gaps</li>
+<li>producing structured reports</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>consultants</li>
+<li>analysts</li>
+<li>business development</li>
+<li>market research</li>
+<li>professional services</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Turn a research question into an organised evidence-backed briefing.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Research Agent">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="29. Research Agent">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="30">
+          <summary>
+            <span class="product-number">30</span>
+            <div class="product-summary-copy"><small>Solution 30</small><h3>Sales Intelligence Agent</h3><p>Know the prospect before contacting them.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>For each potential customer:</p>
+<ul>
+<li>research company</li>
+<li>understand business</li>
+<li>identify signals</li>
+<li>identify likely needs</li>
+<li>prepare briefing</li>
+<li>suggest conversation points</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Know the prospect before contacting them.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Sales Intelligence Agent">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="30. Sales Intelligence Agent">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="5" data-product="31">
+          <summary>
+            <span class="product-number">31</span>
+            <div class="product-summary-copy"><small>Solution 31</small><h3>Proposal Preparation Assistant</h3><p>Prepare stronger proposals without repeatedly starting from zero.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Inputs:</p>
+<ul>
+<li>client requirements</li>
+<li>notes</li>
+<li>company capabilities</li>
+<li>previous proposals</li>
+<li>pricing rules</li>
+</ul>
+<p>Outputs:</p>
+<ul>
+<li>objectives</li>
+<li>scope</li>
+<li>deliverables</li>
+<li>approach</li>
+<li>assumptions</li>
+<li>timeline</li>
+<li>draft proposal</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Prepare stronger proposals without repeatedly starting from zero.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Proposal Preparation Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="31. Proposal Preparation Assistant">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-06" data-family-section="6" style="--family:#c9f6df">
+      <div class="family-head reveal">
+        <div class="family-index">06</div>
+        <div><p class="kicker">Product family 06</p><h2>Data + AI Intelligence Products</h2><p>Combine reliable data with AI analysis, monitoring, management reporting and semantic search.</p></div>
+        <span class="family-count">9 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="6" data-product="32">
+          <summary>
+            <span class="product-number">32</span>
+            <div class="product-summary-copy"><small>Solution 32</small><h3>Ask Your Business Data</h3><p>Ask business questions in natural language instead of waiting for a new report.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A conversational interface over real business data.</p>
+<h3>Manager Can Ask</h3>
+<blockquote>
+<p>“Which customers generated the most profit this quarter?”</p>
+</blockquote>
+<blockquote>
+<p>“Which products are declining?”</p>
+</blockquote>
+<blockquote>
+<p>“What caused last month's increase in returns?”</p>
+</blockquote>
+<h3>System Can</h3>
+<ul>
+<li>query data</li>
+<li>calculate</li>
+<li>analyse</li>
+<li>visualise</li>
+<li>explain</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Ask business questions in natural language instead of waiting for a new report.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Ask Your Business Data">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="32. Ask Your Business Data">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="33">
+          <summary>
+            <span class="product-number">33</span>
+            <div class="product-summary-copy"><small>Solution 33</small><h3>AI Management Analyst</h3><p>Turn operational data into management intelligence.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Connect business datasets to an AI analysis layer.</p>
+<h3>Capabilities</h3>
+<ul>
+<li>KPI analysis</li>
+<li>variance analysis</li>
+<li>trends</li>
+<li>anomalies</li>
+<li>comparisons</li>
+<li>explanations</li>
+<li>visualisations</li>
+<li>management summaries</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Turn operational data into management intelligence.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Management Analyst">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="33. AI Management Analyst">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="34">
+          <summary>
+            <span class="product-number">34</span>
+            <div class="product-summary-copy"><small>Solution 34</small><h3>Automated Management Reporting System</h3><p>Stop manually rebuilding the same management report every week.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Automatically create:</p>
+<ul>
+<li>daily reports</li>
+<li>weekly summaries</li>
+<li>monthly packs</li>
+<li>charts</li>
+<li>KPI commentary</li>
+<li>exceptions</li>
+<li>trends</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Stop manually rebuilding the same management report every week.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Automated Management Reporting System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="34. Automated Management Reporting System">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="35">
+          <summary>
+            <span class="product-number">35</span>
+            <div class="product-summary-copy"><small>Solution 35</small><h3>Customer 360 Intelligence Assistant</h3><p>Combine:</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Combine:</p>
+<ul>
+<li>CRM</li>
+<li>sales</li>
+<li>orders</li>
+<li>support</li>
+<li>payments</li>
+<li>emails</li>
+<li>account activity</li>
+</ul>
+<h3>User Asks</h3>
+<blockquote>
+<p>“Brief me on Customer ABC before today's meeting.”</p>
+</blockquote>
+<h3>Output</h3>
+<ul>
+<li>relationship summary</li>
+<li>revenue</li>
+<li>recent orders</li>
+<li>open issues</li>
+<li>payment behaviour</li>
+<li>potential risks</li>
+<li>opportunities</li>
+</ul>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Customer 360 Intelligence Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="35. Customer 360 Intelligence Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="36">
+          <summary>
+            <span class="product-number">36</span>
+            <div class="product-summary-copy"><small>Solution 36</small><h3>Inventory Intelligence Assistant</h3><p>Move from stock reporting toward stock intelligence.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Ask:</p>
+<blockquote>
+<p>“Which items are below minimum stock?”</p>
+</blockquote>
+<blockquote>
+<p>“What has not moved in six months?”</p>
+</blockquote>
+<blockquote>
+<p>“Which items show unusual demand?”</p>
+</blockquote>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Move from stock reporting toward stock intelligence.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Inventory Intelligence Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="36. Inventory Intelligence Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="37">
+          <summary>
+            <span class="product-number">37</span>
+            <div class="product-summary-copy"><small>Solution 37</small><h3>Manufacturing Operations Intelligence</h3><p>Understand operational performance without manually combining multiple reports.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Combine information such as:</p>
+<ul>
+<li>production</li>
+<li>downtime</li>
+<li>stock</li>
+<li>quality</li>
+<li>maintenance</li>
+<li>labour</li>
+</ul>
+<h3>Manager Asks</h3>
+<blockquote>
+<p>“Why was yesterday's production below target?”</p>
+</blockquote>
+<p>The system investigates connected data and prepares an evidence-based explanation.</p>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Understand operational performance without manually combining multiple reports.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Manufacturing Operations Intelligence">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="37. Manufacturing Operations Intelligence">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="38">
+          <summary>
+            <span class="product-number">38</span>
+            <div class="product-summary-copy"><small>Solution 38</small><h3>AI Data Quality Agent</h3><p>AI-assisted monitoring of data reliability.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Continuously monitor business data.</p>
+<h3>Detect</h3>
+<ul>
+<li>missing values</li>
+<li>duplicates</li>
+<li>abnormal volume</li>
+<li>unusual patterns</li>
+<li>schema changes</li>
+<li>broken feeds</li>
+</ul>
+<h3>Example</h3>
+<blockquote>
+<p>“Supplier feed is missing product codes in 18% of today's records.”</p>
+</blockquote>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>AI-assisted monitoring of data reliability.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Data Quality Agent">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="38. AI Data Quality Agent">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="39">
+          <summary>
+            <span class="product-number">39</span>
+            <div class="product-summary-copy"><small>Solution 39</small><h3>Data Pipeline Operations Assistant</h3><p>Monitor data pipelines and help investigate failures.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Monitor data pipelines and help investigate failures.</p>
+<h3>When Something Breaks</h3>
+<p>The assistant can:</p>
+<ul>
+<li>inspect logs</li>
+<li>identify affected data</li>
+<li>explain likely cause</li>
+<li>estimate business impact</li>
+<li>suggest investigation steps</li>
+<li>notify responsible staff</li>
+</ul>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Data Pipeline Operations Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="39. Data Pipeline Operations Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="6" data-product="40">
+          <summary>
+            <span class="product-number">40</span>
+            <div class="product-summary-copy"><small>Solution 40</small><h3>Semantic Business Data Search</h3><p>Find similar situations even when different wording was used.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Search records by <strong>meaning</strong>, not only exact text.</p>
+<h3>Applications</h3>
+<ul>
+<li>complaints</li>
+<li>incidents</li>
+<li>support cases</li>
+<li>product descriptions</li>
+<li>quality reports</li>
+<li>maintenance records</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Find similar situations even when different wording was used.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Semantic Business Data Search">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="40. Semantic Business Data Search">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-07" data-family-section="7" style="--family:#ffe6a8">
+      <div class="family-head reveal">
+        <div class="family-index">07</div>
+        <div><p class="kicker">Product family 07</p><h2>Connected AI &amp; Integration Systems</h2><p>Create controlled gateways between AI, business tools, APIs, databases, documents and permissions.</p></div>
+        <span class="family-count">3 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="7" data-product="41">
+          <summary>
+            <span class="product-number">41</span>
+            <div class="product-summary-copy"><small>Solution 41</small><h3>Secure AI Business Connector</h3><p>Connect AI to real business systems without giving it uncontrolled access.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Give an AI assistant controlled access to approved business capabilities.</p>
+<h3>Example Tools</h3>
+<ul>
+<li>customer lookup</li>
+<li>stock lookup</li>
+<li>order lookup</li>
+<li>document search</li>
+<li>task creation</li>
+<li>report generation</li>
+</ul>
+<h3>Controls</h3>
+<ul>
+<li>permissions</li>
+<li>authentication</li>
+<li>logging</li>
+<li>human approval</li>
+<li>restricted actions</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Connect AI to real business systems without giving it uncontrolled access.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Secure AI Business Connector">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="41. Secure AI Business Connector">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="7" data-product="42">
+          <summary>
+            <span class="product-number">42</span>
+            <div class="product-summary-copy"><small>Solution 42</small><h3>AI Integration Gateway</h3><p>Create one controlled integration foundation instead of rebuilding every connection separately.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A reusable layer connecting AI applications to:</p>
+<ul>
+<li>CRM</li>
+<li>ERP</li>
+<li>databases</li>
+<li>APIs</li>
+<li>websites</li>
+<li>documents</li>
+<li>email</li>
+<li>internal applications</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Create one controlled integration foundation instead of rebuilding every connection separately.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Integration Gateway">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="42. AI Integration Gateway">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="7" data-product="43">
+          <summary>
+            <span class="product-number">43</span>
+            <div class="product-summary-copy"><small>Solution 43</small><h3>Private Business AI Workspace</h3><p>A business-specific AI environment rather than a generic chatbot.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A secure AI workspace built around an organisation's:</p>
+<ul>
+<li>documents</li>
+<li>data</li>
+<li>tools</li>
+<li>users</li>
+<li>permissions</li>
+<li>workflows</li>
+</ul>
+<h3>Possible Capabilities</h3>
+<ul>
+<li>knowledge search</li>
+<li>analysis</li>
+<li>research</li>
+<li>document processing</li>
+<li>tool use</li>
+<li>reporting</li>
+<li>workflow execution</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>A business-specific AI environment rather than a generic chatbot.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Private Business AI Workspace">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="43. Private Business AI Workspace">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-08" data-family-section="8" style="--family:#ffdce8">
+      <div class="family-head reveal">
+        <div class="family-index">08</div>
+        <div><p class="kicker">Product family 08</p><h2>Intelligent Customer Experiences</h2><p>Help visitors find answers, choose the right option and reach sales teams with better context.</p></div>
+        <span class="family-count">3 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="8" data-product="44">
+          <summary>
+            <span class="product-number">44</span>
+            <div class="product-summary-copy"><small>Solution 44</small><h3>AI Website Assistant</h3><p>Turn the website from a collection of pages into an interactive information service.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Instead of forcing visitors to search pages manually, the website can answer questions using approved company content.</p>
+<h3>Features</h3>
+<ul>
+<li>product/service Q&amp;A</li>
+<li>navigation help</li>
+<li>information retrieval</li>
+<li>lead capture</li>
+<li>human escalation</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Turn the website from a collection of pages into an interactive information service.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Website Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="44. AI Website Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="8" data-product="45">
+          <summary>
+            <span class="product-number">45</span>
+            <div class="product-summary-copy"><small>Solution 45</small><h3>Intelligent Product / Service Finder</h3><p>Help customers find the right option without understanding the catalogue structure.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Customer describes a need.</p>
+<p>The system asks relevant questions and recommends suitable options.</p>
+<h3>Example</h3>
+<blockquote>
+<p>“I need equipment suitable for a 100-person outdoor event.”</p>
+</blockquote>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Help customers find the right option without understanding the catalogue structure.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Intelligent Product / Service Finder">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="45. Intelligent Product / Service Finder">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="8" data-product="46">
+          <summary>
+            <span class="product-number">46</span>
+            <div class="product-summary-copy"><small>Solution 46</small><h3>AI Lead Qualification System</h3><p>Give salespeople qualified context before they respond.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Automatically analyse new leads.</p>
+<h3>Determine</h3>
+<ul>
+<li>requirement</li>
+<li>budget signals</li>
+<li>urgency</li>
+<li>location</li>
+<li>service fit</li>
+<li>information missing</li>
+<li>recommended next step</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Give salespeople qualified context before they respond.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="AI Lead Qualification System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="46. AI Lead Qualification System">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-09" data-family-section="9" style="--family:#ccedff">
+      <div class="family-head reveal">
+        <div class="family-index">09</div>
+        <div><p class="kicker">Product family 09</p><h2>AI-Powered Internal Operations</h2><p>Turn meetings, voice, cases and workflows into structured, reusable operational intelligence.</p></div>
+        <span class="family-count">4 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="9" data-product="47">
+          <summary>
+            <span class="product-number">47</span>
+            <div class="product-summary-copy"><small>Solution 47</small><h3>Meeting Intelligence System</h3><p>Meetings become trackable work instead of forgotten notes.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Turn meetings into:</p>
+<ul>
+<li>summaries</li>
+<li>decisions</li>
+<li>actions</li>
+<li>owners</li>
+<li>deadlines</li>
+<li>unresolved issues</li>
+<li>follow-up drafts</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Meetings become trackable work instead of forgotten notes.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Meeting Intelligence System">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="47. Meeting Intelligence System">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="9" data-product="48">
+          <summary>
+            <span class="product-number">48</span>
+            <div class="product-summary-copy"><small>Solution 48</small><h3>Voice-to-Workflow Assistant</h3><p>A worker speaks naturally:</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>A worker speaks naturally:</p>
+<blockquote>
+<p>“Customer ABC needs twenty replacement units by Friday.”</p>
+</blockquote>
+<p>System converts it into:</p>
+<ul>
+<li>customer</li>
+<li>quantity</li>
+<li>urgency</li>
+<li>deadline</li>
+<li>structured request</li>
+</ul>
+<h3>Suitable For</h3>
+<ul>
+<li>field workers</li>
+<li>sales</li>
+<li>maintenance</li>
+<li>logistics</li>
+<li>trades</li>
+</ul>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Voice-to-Workflow Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="48. Voice-to-Workflow Assistant">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="9" data-product="49">
+          <summary>
+            <span class="product-number">49</span>
+            <div class="product-summary-copy"><small>Solution 49</small><h3>Similar Incident &amp; Case Finder</h3><p>Use the organisation&#x27;s past experience to solve today&#x27;s problem.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>When a new problem appears, the system searches historical cases for related incidents and previous solutions.</p>
+<h3>Suitable For</h3>
+<ul>
+<li>support</li>
+<li>manufacturing</li>
+<li>maintenance</li>
+<li>quality</li>
+<li>complaints</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Use the organisation's past experience to solve today's problem.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Similar Incident &amp; Case Finder">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="49. Similar Incident &amp; Case Finder">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="9" data-product="50">
+          <summary>
+            <span class="product-number">50</span>
+            <div class="product-summary-copy"><small>Solution 50</small><h3>Intelligent Process Improvement Assistant</h3><p>Improve the process before buying technology.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>The business explains a workflow.</p>
+<p>The system helps identify:</p>
+<ul>
+<li>repeated tasks</li>
+<li>manual data entry</li>
+<li>handoff delays</li>
+<li>unnecessary steps</li>
+<li>information gaps</li>
+<li>automation opportunities</li>
+</ul>
+<h3>Important</h3>
+<p>The recommendation may be:</p>
+<ul>
+<li>AI</li>
+<li>automation</li>
+<li>a simple application</li>
+<li>better data</li>
+<li>process redesign</li>
+<li>no new technology at all</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Improve the process before buying technology.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Intelligent Process Improvement Assistant">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="50. Intelligent Process Improvement Assistant">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><section class="family-block" id="family-10" data-family-section="10" style="--family:#f4dfbd">
+      <div class="family-head reveal">
+        <div class="family-index">10</div>
+        <div><p class="kicker">Product family 10</p><h2>Custom &amp; White-Label Digital Products</h2><p>White-label platforms, custom AI products and focused internal tools without unnecessary platform bloat.</p></div>
+        <span class="family-count">3 solutions</span>
+      </div>
+      <div class="product-list"><details class="product-card reveal" data-family="10" data-product="51">
+          <summary>
+            <span class="product-number">51</span>
+            <div class="product-summary-copy"><small>Solution 51</small><h3>White-Label AI Knowledge Platform</h3><p>Reusable underlying platform customised for individual organisations.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Reusable underlying platform customised for individual organisations.</p>
+<h3>Client A</h3>
+<p>Manufacturing knowledge assistant.</p>
+<h3>Client B</h3>
+<p>Training assistant.</p>
+<h3>Client C</h3>
+<p>HR assistant.</p>
+<h3>Client D</h3>
+<p>Customer service assistant.</p>
+<h3>Shared Core</h3>
+<ul>
+<li>users</li>
+<li>documents</li>
+<li>RAG</li>
+<li>citations</li>
+<li>search</li>
+<li>admin</li>
+<li>logs</li>
+<li>AI provider</li>
+<li>permissions</li>
+</ul>
+<h3>Business Benefit</h3>
+<p>We can deliver customised solutions without rebuilding the entire platform every time.</p>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="White-Label AI Knowledge Platform">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="51. White-Label AI Knowledge Platform">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="10" data-product="52">
+          <summary>
+            <span class="product-number">52</span>
+            <div class="product-summary-copy"><small>Solution 52</small><h3>Custom AI SaaS Product</h3><p>Move an AI-enabled product idea from concept to a working digital application.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>For entrepreneurs or organisations with a product idea.</p>
+<h3>We Can Build</h3>
+<ul>
+<li>frontend</li>
+<li>backend</li>
+<li>database</li>
+<li>APIs</li>
+<li>authentication</li>
+<li>AI</li>
+<li>RAG</li>
+<li>workflows</li>
+<li>analytics</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Move an AI-enabled product idea from concept to a working digital application.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Custom AI SaaS Product">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="52. Custom AI SaaS Product">Copy solution name</button></div>
+          </div>
+        </details><details class="product-card reveal" data-family="10" data-product="53">
+          <summary>
+            <span class="product-number">53</span>
+            <div class="product-summary-copy"><small>Solution 53</small><h3>Internal Business Tool</h3><p>Solve one expensive internal problem without buying a huge software platform.</p></div>
+            <span class="product-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="product-body"><p>Not every client needs a public SaaS platform.</p>
+<p>We can build small focused tools for internal teams.</p>
+<h3>Examples</h3>
+<ul>
+<li>data cleaner</li>
+<li>report generator</li>
+<li>document classifier</li>
+<li>quote assistant</li>
+<li>search utility</li>
+<li>staff portal</li>
+<li>upload processor</li>
+</ul>
+<h3>Client Outcome</h3>
+<blockquote>
+<p><strong>Solve one expensive internal problem without buying a huge software platform.</strong></p>
+</blockquote>
+
+            <div class="product-action"><a href="#contact" class="btn btn-dark product-cta" data-solution="Internal Business Tool">Discuss this solution →</a><button type="button" class="text-button copy-solution" data-copy="53. Internal Business Tool">Copy solution name</button></div>
+          </div>
+        </details></div>
+    </section><div class="no-results" id="noResults"><h2>No matching solution found.</h2><p>That does not mean your problem does not fit. Describe it in your own words and we can start there.</p><a class="btn btn-dark" href="#contact">Tell Us the Problem →</a></div></section>
+<section class="flagship" id="flagship"><div class="shell"><div class="reveal"><p class="kicker">Our flagship combined offer</p><h2 class="section-title">Business Intelligence & AI Operations Desk</h2><p class="section-lede">A configurable system combining business data, a secure application layer, intelligence and controlled action — adapted around the organisation's actual workflow.</p></div><div class="flag-grid"><article class="flag-card reveal"><small>01</small><h3>Data</h3><ul><li>Business datasets</li><li>Documents</li><li>Databases</li><li>APIs</li></ul></article><article class="flag-card reveal"><small>02</small><h3>Application</h3><ul><li>Secure login</li><li>Dashboard</li><li>Users</li><li>Workflows</li><li>Administration</li><li>Reporting</li></ul></article><article class="flag-card reveal"><small>03</small><h3>Intelligence</h3><ul><li>RAG</li><li>Semantic search</li><li>AI analysis</li><li>Agents</li><li>Document intelligence</li><li>Tool calling</li></ul></article><article class="flag-card reveal"><small>04</small><h3>Actions</h3><ul><li>Tasks</li><li>Approvals</li><li>Reports</li><li>Notifications</li><li>Controlled integrations</li></ul></article></div><div class="flag-users reveal"><span>Manufacturing</span><span>Professional services</span><span>Logistics</span><span>Training</span><span>Consulting</span><span>Customer support</span><span>Operations</span><span>SMEs</span></div></div></section>
+<section class="how" id="how"><div class="shell"><div class="reveal"><p class="kicker">Typical client journey</p><h2 class="section-title">Start with reality.<br>Build toward production.</h2><p class="section-lede">The route stays practical: understand the problem, design the right solution, prove it with realistic workflows, then strengthen it for real use.</p></div><div class="journey"><article class="journey-card reveal"><b>01</b><h3>Problem Discovery</h3><p>Understand what is difficult, what takes time, what is repeated, where information lives, who uses the process and what outcome matters.</p></article><article class="journey-card reveal"><b>02</b><h3>Solution Design</h3><p>Decide whether the answer requires better data, an application, automation, AI, RAG, an agent, integration — or something simpler.</p></article><article class="journey-card reveal"><b>03</b><h3>Working Prototype</h3><p>Build a focused implementation using realistic data and workflows.</p></article><article class="journey-card reveal"><b>04</b><h3>Pilot</h3><p>Real users test the solution.</p></article><article class="journey-card reveal"><b>05</b><h3>Production Delivery</h3><p>Improve reliability, security, permissions, UX, monitoring and deployment.</p></article><article class="journey-card reveal"><b>06</b><h3>Improvement & Support</h3><p>The system evolves with real usage.</p></article></div><div class="engagement reveal"><h3>Ways clients can work with us</h3><p>Start at the level that matches the uncertainty and scope of the problem.</p><div class="engagement-grid"><div class="engage-card"><strong>Proof-of-Concept</strong><span>Validate an idea before a larger investment.</span></div><div class="engage-card"><strong>Fixed-Scope Build</strong><span>Deliver a defined business application or AI solution.</span></div><div class="engage-card"><strong>Customisation</strong><span>Adapt an existing solution architecture to the client's workflow.</span></div><div class="engage-card"><strong>Integration Project</strong><span>Connect existing systems, data and AI.</span></div><div class="engage-card"><strong>AI/Data Modernisation</strong><span>Improve an existing process or application using modern data and AI capabilities.</span></div><div class="engage-card"><strong>Ongoing Solution Partnership</strong><span>Continuous improvement, support and development.</span></div></div></div></div></section>
+<section class="sectors"><div class="shell"><div class="reveal"><p class="kicker">Who we can serve</p><h2 class="section-title">Built around workflows,<br>useful across sectors.</h2><p class="section-lede">Our delivery model can support clients internationally wherever data, documents, customer journeys, operational knowledge or repeated work need to become more useful.</p></div><div class="sector-grid reveal"><span class="sector">Manufacturing</span><span class="sector">Logistics</span><span class="sector">Warehousing</span><span class="sector">Professional services</span><span class="sector">Consulting</span><span class="sector">Training</span><span class="sector">Education</span><span class="sector">Ecommerce</span><span class="sector">SaaS</span><span class="sector">Property</span><span class="sector">Construction</span><span class="sector">Field services</span><span class="sector">Hospitality</span><span class="sector">Sales organisations</span><span class="sector">Support teams</span><span class="sector">Community organisations</span><span class="sector">Growing SMEs</span></div><div class="difference-grid"><article class="difference-card reveal"><small>01</small><h3>Problem Before Technology</h3><p>We do not force AI into every project.</p></article><article class="difference-card reveal"><small>02</small><h3>End-to-End Thinking</h3><p>We can work across data → application → AI → workflow rather than treating each layer as a separate world.</p></article><article class="difference-card reveal"><small>03</small><h3>AI-Assisted Building</h3><p>AI accelerates implementation, research, testing and iteration. Human judgement directs the solution.</p></article><article class="difference-card reveal"><small>04</small><h3>Vendor Flexibility</h3><p>Solutions can use local, open-source or cloud technologies depending on requirements, privacy, cost, scale and reliability.</p></article><article class="difference-card reveal"><small>05</small><h3>Practical Over Impressive</h3><p>The objective is not the most technically complicated system. The objective is the most useful one.</p></article></div></div></section>
+<section class="proof" id="proof"><div class="shell"><div class="reveal"><p class="kicker">Working proof</p><h2 class="section-title">Open something we built.</h2><p class="section-lede">The ecosystem includes public tools, learning systems and case-study environments. Useful work is a stronger signal than a list of technologies.</p></div><div class="proof-grid"><a class="proof-card reveal" href="https://qr.detleng.com/" target="_blank" rel="noopener"><div><small>Free public utility</small><h3>QR Studio</h3><p>Create practical QR codes in the browser.</p></div><b>Open ↗</b></a><a class="proof-card reveal" href="https://csv.detleng.com/" target="_blank" rel="noopener"><div><small>Free data utility</small><h3>CSV Cleaner</h3><p>Clean common CSV problems, preview changes and export a cleaner file.</p></div><b>Open ↗</b></a><a class="proof-card reveal" href="https://mcq.detleng.com/" target="_blank" rel="noopener"><div><small>Free learning utility</small><h3>MCQ Generator</h3><p>Turn suitable learning material into browser-based question practice.</p></div><b>Open ↗</b></a><a class="proof-card reveal" href="https://python.detleng.com/" target="_blank" rel="noopener"><div><small>Interactive learning product</small><h3>Python Learning Lab</h3><p>A structured interactive learning environment built around runnable Python lessons.</p></div><b>Open ↗</b></a><a class="proof-card reveal" href="https://casestudy.detleng.com/" target="_blank" rel="noopener"><div><small>Evidence</small><h3>Case Studies</h3><p>Problems, approaches, experiments and outcomes across the wider work.</p></div><b>Open ↗</b></a></div></div></section>
+<section class="network" id="ecosystem"><div class="shell"><div class="reveal"><p class="kicker">The wider ecosystem</p><h2 class="section-title">Different doors.<br>One problem-solving direction.</h2><p class="section-lede">Each environment has a distinct role — commercial solutions, local conversation, public utilities, automation, AI, research, proof and education. Solutions is the global commercial catalogue inside that wider network.</p></div><div class="network-group reveal"><div class="network-group-title">Core</div><div class="network-cards"><a class="network-card tone-lime" href="https://www.detleng.com/" target="_blank" rel="noopener"><small>Digital ecosystem</small><strong>DeTLeng</strong><span>↗</span></a><a class="network-card tone-current current" href="https://solutions.detleng.com/"><small>You are here</small><strong>Solutions</strong><span>●</span></a><a class="network-card tone-coral" href="https://mni.detleng.com/" target="_blank" rel="noopener"><small>Muhammad Naveed Ishaque · Solution Provider</small><strong>MNI</strong><span>↗</span></a><a class="network-card tone-mint" href="https://lfds.detleng.com/" target="_blank" rel="noopener"><small>Longford · local problem-solving door</small><strong>LFDS</strong><span>↗</span></a></div></div><div class="network-group reveal"><div class="network-group-title">Build</div><div class="network-cards"><a class="network-card tone-cyan" href="https://platform.detleng.com/" target="_blank" rel="noopener"><small>Working systems &amp; digital environments</small><strong>Platform</strong><span>↗</span></a><a class="network-card tone-lime" href="https://automation.detleng.com/" target="_blank" rel="noopener"><small>Repeated work &amp; workflow improvement</small><strong>Automation</strong><span>↗</span></a><a class="network-card tone-violet" href="https://agents.detleng.com/" target="_blank" rel="noopener"><small>AI &amp; agentic capability</small><strong>Agents</strong><span>↗</span></a><a class="network-card tone-blue" href="https://inteligencia.detleng.com/" target="_blank" rel="noopener"><small>Applied intelligence</small><strong>Inteligencia</strong><span>↗</span></a></div></div><div class="network-group reveal"><div class="network-group-title">Business</div><div class="network-cards"><a class="network-card tone-coral" href="https://naveed.detleng.com/" target="_blank" rel="noopener"><small>Practical business problem-solving</small><strong>Business Solutions</strong><span>↗</span></a></div></div><div class="network-group reveal"><div class="network-group-title">Think &amp; Prove</div><div class="network-cards"><a class="network-card tone-cyan" href="https://insights.detleng.com/" target="_blank" rel="noopener"><small>Research &amp; thinking</small><strong>Insights</strong><span>↗</span></a><a class="network-card tone-yellow" href="https://casestudy.detleng.com/" target="_blank" rel="noopener"><small>Evidence, experiments &amp; outcomes</small><strong>Case Studies</strong><span>↗</span></a></div></div><div class="network-group reveal"><div class="network-group-title">Public Tools</div><div class="network-cards"><a class="network-card tone-ink" href="https://qr.detleng.com/" target="_blank" rel="noopener"><small>Free QR utility</small><strong>QR Studio</strong><span>↗</span></a><a class="network-card tone-mint" href="https://csv.detleng.com/" target="_blank" rel="noopener"><small>Free data-cleaning utility</small><strong>CSV Cleaner</strong><span>↗</span></a><a class="network-card tone-yellow" href="https://mcq.detleng.com/" target="_blank" rel="noopener"><small>Free learning utility</small><strong>MCQ Generator</strong><span>↗</span></a></div></div><div class="network-group reveal"><div class="network-group-title">Learning</div><div class="network-cards"><a class="network-card tone-cyan" href="https://python.detleng.com/" target="_blank" rel="noopener"><small>Interactive Python learning</small><strong>Python Learning Lab</strong><span>↗</span></a><a class="network-card tone-violet" href="https://naveed.aapkaustaad.com/" target="_blank" rel="noopener"><small>Digital education capability</small><strong>Educational Solutions</strong><span>↗</span></a><a class="network-card tone-yellow" href="https://alnoor.aapkaustaad.com/" target="_blank" rel="noopener"><small>Education initiative</small><strong>AL-NOOR</strong><span>↗</span></a></div></div></div></section>
+<section class="positioning"><div class="shell reveal"><p class="kicker">Final positioning</p><h2>Not another generic chatbot.<br><em>A global practical solution provider.</em></h2><p>We are not trying to be the cheapest developer, and we are not limited to one framework, one cloud or one category of software. We bring together Data Engineering, Digital Product Architecture, Full-Stack Applications, RAG, Generative AI, Agentic Workflows, Automation, Integration and Human Judgement — and turn the problem into a real, working, useful solution.</p><div class="core-principle"><div>You Bring the Problem.</div><div>We Work Out What It Needs.</div><div>Then We Build It.</div></div></div></section>
+<section class="contact" id="contact"><div class="shell contact-grid"><div class="reveal"><p class="kicker">Start a project</p><h2>What should work better?</h2><p class="contact-copy">You can arrive with a detailed technical brief — or one sentence describing what is frustrating you. Both are valid starting points. We will work from the real situation toward the useful solution.</p><div class="contact-lines"><div>Ireland-based · globally delivered.</div><div>No need to select the technology first.</div><div>Proof-of-concept through production delivery.</div><div>Human judgement remains part of consequential workflows.</div></div></div><form class="form-card reveal" id="enquiryForm" onsubmit="return false;"><div class="form-grid"><div class="field"><label for="name">Your name *</label><input id="name" required autocomplete="name" placeholder="Your name"></div><div class="field"><label for="email">Email *</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div><div class="field"><label for="organisation">Organisation</label><input id="organisation" autocomplete="organization" placeholder="Company / organisation (optional)"></div><div class="field"><label for="area">Closest area</label><select id="area"><option>Not sure — start with the problem</option><option>Business Data &amp; Intelligence Systems</option><option>Full-Stack Business Applications</option><option>AI Knowledge &amp; RAG Products</option><option>Document Intelligence</option><option>AI Agents &amp; Business Automation</option><option>Data + AI Intelligence Products</option><option>Connected AI &amp; Integration Systems</option><option>Intelligent Customer Experiences</option><option>AI-Powered Internal Operations</option><option>Custom &amp; White-Label Digital Products</option><option>Flagship: Business Intelligence & AI Operations Desk</option></select></div><div class="field full"><label for="problem">What is happening? *</label><textarea id="problem" required placeholder="What is slow, repetitive, confusing, disconnected, difficult to search, difficult to analyse or difficult to manage?"></textarea></div><div class="field full"><label for="outcome">What would a better result look like?</label><textarea id="outcome" placeholder="If the problem worked better, what would change for the business or user?"></textarea></div></div><div class="check-title">What do you already have? (optional)</div><div class="checks"><label class="check"><input type="checkbox" value="Business data"> Business data</label><label class="check"><input type="checkbox" value="Spreadsheets / CSV"> Spreadsheets / CSV</label><label class="check"><input type="checkbox" value="Documents / PDFs"> Documents / PDFs</label><label class="check"><input type="checkbox" value="Existing application"> Existing application</label><label class="check"><input type="checkbox" value="APIs / systems"> APIs / systems</label><label class="check"><input type="checkbox" value="Manual workflow"> Manual workflow</label><label class="check"><input type="checkbox" value="Product idea"> Product idea</label><label class="check"><input type="checkbox" value="Not sure"> Not sure</label></div><div class="form-actions"><button class="email-btn" type="button" onclick="sendEmail()">Email DeTLeng →</button><button class="wa-btn" type="button" onclick="sendWhatsApp()">WhatsApp Naveed</button></div><div class="form-note">Your email or WhatsApp app will open with the enquiry prepared. You stay in control of sending it.</div><div class="form-status" id="formStatus" aria-live="polite"></div></form></div></section>
 </main>
-<footer><div class="shell footer-grid"><div><div class="footer-brand">DeTLeng <span>Solutions</span></div><p style="font-size:11px;line-height:1.6">Practical problems.<br>Working solutions.<br>Modern capability behind them.</p></div><div><div class="footer-label">Start</div><div class="footer-links"><a href="#problems">Problems</a><a href="#solutions">Solutions</a><a href="#finder">Solution Finder</a><a href="#contact">Contact</a></div></div><div><div class="footer-label">Useful proof</div><div class="footer-links"><a href="https://qr.detleng.com/">QR Studio</a><a href="https://csv.detleng.com/">CSV Cleaner</a><a href="https://mcq.detleng.com/">MCQ Generator</a><a href="https://casestudy.detleng.com/">Case Studies</a></div></div><div class="footer-end"><span><strong>solutions.detleng.com</strong><br>Tell us what should work better.</span><span>© <span id="year"></span> DeTLeng</span></div></div></footer>
+<footer><div class="shell footer-grid"><div><div class="footer-brand">DeTLeng <span>Solutions</span></div><p style="font-size:11px;line-height:1.65">Practical digital, data and AI-powered business systems.<br>Ireland-based. Globally delivered.</p></div><div><div class="footer-label">Explore</div><div class="footer-links"><a href="#position">Position</a><a href="#catalogue">53 Solutions</a><a href="#flagship">Flagship</a><a href="#how">How We Work</a></div></div><div><div class="footer-label">Proof & network</div><div class="footer-links"><a href="#proof">Working Proof</a><a href="#ecosystem">Ecosystem</a><a href="https://mni.detleng.com/">MNI</a><a href="https://lfds.detleng.com/">LFDS</a></div></div><div class="footer-end"><span><strong>solutions.detleng.com</strong><br>You bring the problem.<br>We work out what it needs.<br>Then we build it.</span><span>© <span id="year"></span> DeTLeng</span></div></div></footer>
 <script>
-const nav=document.getElementById('nav'),menu=document.getElementById('menu');menu.onclick=()=>nav.classList.toggle('open');document.querySelectorAll('.nav-links a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));if('IntersectionObserver'in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>o.observe(e))}else document.querySelectorAll('.reveal').forEach(e=>e.classList.add('visible'));document.getElementById('year').textContent=new Date().getFullYear();
-document.querySelectorAll('[data-prefill]').forEach(a=>a.addEventListener('click',()=>{const p=document.getElementById('problem');if(!p.value.trim())p.value=a.dataset.prefill||''}));
-const fd={start:{bot:'Hello. You do not need to know which DeTLeng service you need. What is closest to your situation?',choices:[['Something takes too much time','time'],['We repeat the same work','repeat'],['Our website needs help','website'],['We have messy data or files','data'],['Customers keep asking the same things','customers'],['I need something built','build'],['I have an educational idea','education'],['My problem is different','different']]},time:{bot:'If the time is disappearing into repeated steps, checking, copying, reports or admin, it may be worth mapping the workflow first.',result:'A workflow or automation review may be a sensible next step.',prefill:'Something is taking too much time and I would like to understand whether the process can be improved or automated.'},repeat:{bot:'Repeated work is often the clearest automation signal.',result:'Show us the repeated steps. We can assess which parts should remain human and which may be automated.',prefill:'We keep repeating the same work and would like to explore a better workflow or automation.'},website:{bot:'A website problem may be about message, mobile usability, enquiries, forms, conversion or technical issues.',result:'Website Rescue / improvement looks like the most relevant starting point.',prefill:'Our website exists, but something about it should work better.'},data:{bot:'If the same spreadsheets, CSVs, exports or files keep needing cleanup, combining or reporting, the bigger problem may be the process around the data.',result:'Data cleanup, reporting or automation may be worth exploring.',prefill:'We have messy data, spreadsheets or files that repeatedly need manual work.'},customers:{bot:'Repeated customer questions can point to a better FAQ, enquiry flow, WhatsApp setup, routing or knowledge assistant.',result:'A customer enquiry / information flow review may be useful.',prefill:'Customers keep asking the same questions and we want a better enquiry or information flow.'},build:{bot:'Describe what the tool should help someone do, who would use it and what a useful first version would achieve.',result:'A working prototype may be the right way to make the idea testable.',prefill:'We have an idea for a tool or system and would like to explore a working prototype.'},education:{bot:'Educational requirements can involve question generation, assessment, content workflows, teacher tools or learner utilities.',result:'Tell us the learner/teacher situation and what should work better.',prefill:'We have an educational idea or workflow and would like to discuss a practical digital solution.'},different:{bot:'Different problems are welcome. You do not need to force it into a category.',result:'Tell us the situation in your own words. We will start there.',prefill:'My problem does not fit the listed categories. Here is what is happening: '}};
-function bubble(t,w='bot'){const d=document.createElement('div');d.className='bubble '+w;d.textContent=t;return d}function restartFinder(){const b=document.getElementById('chatBody');b.innerHTML='';b.appendChild(bubble(fd.start.bot));const c=document.createElement('div');c.className='choices';fd.start.choices.forEach(([l,k])=>{const x=document.createElement('button');x.className='choice-btn';x.textContent=l;x.onclick=()=>choose(l,k);c.appendChild(x)});b.appendChild(c)}function choose(l,k){const b=document.getElementById('chatBody');b.querySelectorAll('.choices').forEach(x=>x.remove());b.appendChild(bubble(l,'user'));const d=fd[k];b.appendChild(bubble(d.bot));b.appendChild(bubble(d.result));const c=document.createElement('div');c.className='choices';const s=document.createElement('button');s.className='choice-btn';s.textContent='Send this situation to Naveed →';s.onclick=()=>{document.getElementById('problem').value=d.prefill;scrollToContact()};const a=document.createElement('button');a.className='choice-btn';a.textContent='Try another route';a.onclick=restartFinder;c.append(s,a);b.appendChild(c);b.scrollTop=b.scrollHeight}function scrollToContact(){document.getElementById('contact').scrollIntoView({behavior:'smooth'})}restartFinder();
-const MAIL='info@detleng.com',WA='34663430258';function collect(){return{name:document.getElementById('name').value.trim(),email:document.getElementById('email').value.trim(),problem:document.getElementById('problem').value.trim(),outcome:document.getElementById('outcome').value.trim(),existing:[...document.querySelectorAll('.check input:checked')].map(x=>x.value)}}function valid(){const d=collect(),s=document.getElementById('formStatus');if(!d.name||!d.email||!d.problem){s.textContent='Please add your name, email and the problem first.';return null}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)){s.textContent='Please enter a valid email address.';return null}s.textContent='';return d}function body(d){return['DeTLeng Solutions — New enquiry','',`Name: ${d.name}`,`Email: ${d.email}`,'','WHAT IS HAPPENING?',d.problem,'','WHAT WOULD A BETTER RESULT LOOK LIKE?',d.outcome||'Not specified','','WHAT THEY ALREADY HAVE:',d.existing.length?d.existing.join(', '):'Not specified','','Submitted from: https://solutions.detleng.com/'].join('\n')}function sendEmail(){const d=valid();if(!d)return;location.href=`mailto:${MAIL}?subject=${encodeURIComponent(d.email+' — Solution enquiry from solutions.detleng.com')}&body=${encodeURIComponent(body(d))}`;document.getElementById('formStatus').textContent='Your email app should open with the enquiry prepared.'}function sendWhatsApp(){const d=valid();if(!d)return;window.open(`https://wa.me/${WA}?text=${encodeURIComponent(body(d))}`,'_blank','noopener');document.getElementById('formStatus').textContent='WhatsApp should open with the enquiry prepared.'}
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+menu?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false')});
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu?.setAttribute('aria-expanded','false')}));
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.06});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'))}
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Search + family filter across all 53 catalogue entries.
+const search=document.getElementById('catalogueSearch');
+const filterBtns=[...document.querySelectorAll('.filter-btn')];
+const productCards=[...document.querySelectorAll('.product-card')];
+const familySections=[...document.querySelectorAll('[data-family-section]')];
+const statusEl=document.getElementById('catalogueStatus');
+const noResults=document.getElementById('noResults');
+let activeFamily='all';
+function applyCatalogueFilter(){
+  const q=(search.value||'').trim().toLowerCase();let shown=0;
+  productCards.forEach(card=>{const family=card.dataset.family;const matchesFamily=activeFamily==='all'||family===activeFamily;const matchesText=!q||card.textContent.toLowerCase().includes(q);const show=matchesFamily&&matchesText;card.hidden=!show;if(show)shown++;});
+  familySections.forEach(sec=>{const visible=[...sec.querySelectorAll('.product-card')].some(c=>!c.hidden);sec.hidden=!visible;});
+  statusEl.textContent=shown===53&&!q&&activeFamily==='all'?'Showing all 53 solutions across 10 product families.':`Showing ${shown} of 53 solutions${q?` matching “${search.value.trim()}”`:''}.`;
+  noResults.classList.toggle('show',shown===0);
+}
+search.addEventListener('input',applyCatalogueFilter);
+filterBtns.forEach(btn=>btn.addEventListener('click',()=>{filterBtns.forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeFamily=btn.dataset.filter;applyCatalogueFilter();if(activeFamily!=='all'){const sec=document.querySelector(`[data-family-section="${activeFamily}"]`);sec?.scrollIntoView({behavior:'smooth',block:'start'})}}));
+
+// Product CTAs prefill the enquiry without forcing a technology choice.
+document.querySelectorAll('.product-cta').forEach(a=>a.addEventListener('click',()=>{const title=a.dataset.solution||'';const p=document.getElementById('problem');if(!p.value.trim())p.value=`We would like to discuss the following solution pattern: ${title}. Our situation is: `;document.getElementById('area').value=[...document.getElementById('area').options].find(o=>title.toLowerCase().includes(o.textContent.toLowerCase().split('&')[0].trim()))?.value||document.getElementById('area').value;}));
+document.querySelectorAll('.copy-solution').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);const old=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=old,1200)}catch(e){}}));
+
+const MAIL='info@detleng.com',WA='34663430258';
+function collect(){return{name:document.getElementById('name').value.trim(),email:document.getElementById('email').value.trim(),organisation:document.getElementById('organisation').value.trim(),area:document.getElementById('area').value,problem:document.getElementById('problem').value.trim(),outcome:document.getElementById('outcome').value.trim(),existing:[...document.querySelectorAll('.check input:checked')].map(x=>x.value)}}
+function valid(){const d=collect(),s=document.getElementById('formStatus');if(!d.name||!d.email||!d.problem){s.textContent='Please add your name, email and the problem first.';return null}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)){s.textContent='Please enter a valid email address.';return null}s.textContent='';return d}
+function body(d){return['DeTLeng Solutions — Global solution enquiry','',`Name: ${d.name}`,`Email: ${d.email}`,`Organisation: ${d.organisation||'Not specified'}`,`Closest area: ${d.area}`,'','WHAT IS HAPPENING?',d.problem,'','WHAT WOULD A BETTER RESULT LOOK LIKE?',d.outcome||'Not specified','','WHAT THEY ALREADY HAVE:',d.existing.length?d.existing.join(', '):'Not specified','','Submitted from: https://solutions.detleng.com/'].join('\n')}
+function sendEmail(){const d=valid();if(!d)return;location.href=`mailto:${MAIL}?subject=${encodeURIComponent(d.email+' — Solution enquiry from solutions.detleng.com')}&body=${encodeURIComponent(body(d))}`;document.getElementById('formStatus').textContent='Your email app should open with the enquiry prepared.'}
+function sendWhatsApp(){const d=valid();if(!d)return;window.open(`https://wa.me/${WA}?text=${encodeURIComponent(body(d))}`,'_blank','noopener');document.getElementById('formStatus').textContent='WhatsApp should open with the enquiry prepared.'}
 </script>
-</body></html>
+</body>
+</html>
